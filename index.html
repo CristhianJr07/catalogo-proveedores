@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Colección Óptica | Catálogo Interactivo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Syne:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #05080c;
+      --surface: #0c1118;
+      --surface-hover: #131b26;
+      --border: rgba(255, 255, 255, 0.08);
+      --gold: #eab308;
+      --gold-soft: rgba(234, 179, 8, 0.15);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Outfit', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Navbar estilo estudio */
+    nav {
+      position: sticky; top: 0; z-index: 50;
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 1.1rem 5%;
+      background: rgba(5, 8, 12, 0.78);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+    }
+    .logo {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.35rem; font-weight: 700; letter-spacing: -0.5px;
+      color: #fff; text-decoration: none;
+    }
+    .logo span { color: var(--gold); }
+    .nav-links { display: flex; gap: 1.8rem; align-items: center; }
+    .nav-links a {
+      color: var(--muted); text-decoration: none; font-size: 0.92rem;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: #fff; }
+    .btn-gold {
+      background: transparent;
+      color: var(--gold);
+      border: 1px solid rgba(234, 179, 8, 0.5);
+      padding: 0.55rem 1.3rem;
+      border-radius: 999px;
+      font-size: 0.9rem; font-weight: 500;
+      cursor: pointer; transition: all 0.25s ease;
+    }
+    .btn-gold:hover {
+      background: var(--gold); color: #05080c;
+      box-shadow: 0 0 24px rgba(234, 179, 8, 0.4);
+    }
+
+    /* Hero con resplandores animados */
+    .hero {
+      position: relative;
+      padding: 5.5rem 5% 4.5rem;
+      text-align: center;
+      overflow: hidden;
+    }
+    .orb {
+      position: absolute; border-radius: 50%; filter: blur(95px);
+      z-index: 0; pointer-events: none; opacity: 0.55;
+      animation: floatOrb 10s ease-in-out infinite alternate;
+    }
+    .orb-1 { width: 380px; height: 380px; background: radial-gradient(circle, #f59e0b, #b91c1c); top: -80px; left: 22%; }
+    .orb-2 { width: 420px; height: 420px; background: radial-gradient(circle, #6366f1, #ec4899); top: -40px; right: 20%; animation-delay: -5s; }
+    @keyframes floatOrb {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(30px, 25px) scale(1.12); }
+    }
+    .hero-content { position: relative; z-index: 2; max-width: 860px; margin: 0 auto; }
+    .hero-tag {
+      display: inline-block; padding: 0.35rem 1rem; border-radius: 999px;
+      border: 1px solid var(--border); background: rgba(255,255,255,0.03);
+      font-size: 0.82rem; color: var(--gold); letter-spacing: 1px; text-transform: uppercase;
+      margin-bottom: 1.4rem;
+    }
+    .hero h1 {
+      font-size: clamp(2.4rem, 5.5vw, 4.3rem);
+      font-weight: 400; line-height: 1.08; letter-spacing: -1.5px;
+      margin-bottom: 1.2rem;
+    }
+    .hero p {
+      color: var(--muted); font-size: 1.08rem; font-weight: 300;
+      max-width: 620px; margin: 0 auto 2rem; line-height: 1.6;
+    }
+
+    /* Cinta infinita (Marquee) en movimiento */
+    .marquee-wrap {
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.015);
+      padding: 1.15rem 0;
+      overflow: hidden;
+      display: flex;
+      user-select: none;
+    }
+    .marquee-track {
+      display: flex; gap: 2.5rem; white-space: nowrap;
+      animation: scrollMarquee 28s linear infinite;
+    }
+    .marquee-wrap:hover .marquee-track { animation-play-state: paused; }
+    .marquee-item {
+      font-size: 1.35rem; font-weight: 300; color: rgba(255, 255, 255, 0.45);
+      display: flex; align-items: center; gap: 2.5rem;
+      transition: color 0.2s;
+    }
+    .marquee-item:hover { color: #fff; }
+    .marquee-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--gold); opacity: 0.7; }
+    @keyframes scrollMarquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* Barra de filtros Glassmorphism */
+    .controls-section { max-width: 1360px; margin: 2.5rem auto 1.2rem; padding: 0 4%; }
+    .filter-bar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.1rem;
+      display: grid;
+      grid-template-columns: 1.5fr repeat(4, 1fr) auto;
+      gap: 0.8rem;
+    }
+    @media (max-width: 1024px) { .filter-bar { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 600px) { .filter-bar { grid-template-columns: 1fr; } }
+
+    .filter-bar input, .filter-bar select {
+      background: #070b10;
+      color: #fff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.75rem 1rem;
+      font-family: inherit; font-size: 0.92rem;
+      outline: none; transition: border-color 0.2s;
+    }
+    .filter-bar input:focus, .filter-bar select:focus { border-color: var(--gold); }
+    .btn-clear {
+      background: rgba(255,255,255,0.05); color: var(--muted);
+      border: 1px solid var(--border); border-radius: 10px;
+      padding: 0 1.1rem; cursor: pointer; font-family: inherit;
+      transition: all 0.2s;
+    }
+    .btn-clear:hover { background: rgba(239, 68, 68, 0.15); color: #fca5a5; border-color: rgba(239, 68, 68, 0.4); }
+
+    /* Barra de estado y modo vista cliente */
+    .status-bar {
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;
+      margin: 1.2rem 0 1.5rem; font-size: 0.92rem; color: var(--muted);
+    }
+    .toggle-client {
+      display: flex; align-items: center; gap: 0.5rem; cursor: pointer;
+      background: var(--surface); padding: 0.45rem 0.9rem; border-radius: 999px;
+      border: 1px solid var(--border); font-size: 0.85rem; color: #fff;
+    }
+
+    /* Grid y tarjetas con iluminación interactiva */
+    .grid {
+      max-width: 1360px; margin: 0 auto 4rem; padding: 0 4%;
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(275px, 1fr));
+      gap: 1.4rem;
+    }
+    .card {
+      position: relative;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex; flex-direction: column;
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+    .card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(234, 179, 8, 0.45);
+      box-shadow: 0 16px 35px rgba(0, 0, 0, 0.6);
+    }
+    .img-box {
+      position: relative;
+      background: #ffffff;
+      height: 230px;
+      display: flex; align-items: center; justify-content: center;
+      overflow: hidden; cursor: zoom-in;
+    }
+    .img-box img {
+      width: 100%; height: 100%; object-fit: contain; padding: 0.75rem;
+      transition: transform 0.35s ease;
+    }
+    .card:hover .img-box img { transform: scale(1.06); }
+    .prov-pill {
+      position: absolute; top: 10px; left: 10px;
+      background: rgba(5, 8, 12, 0.85); color: var(--gold);
+      backdrop-filter: blur(6px);
+      font-size: 0.72rem; font-weight: 600; letter-spacing: 0.4px;
+      padding: 0.28rem 0.65rem; border-radius: 999px;
+      border: 1px solid rgba(234, 179, 8, 0.3);
+    }
+    body.modo-cliente .prov-pill { display: none; }
+
+    .card-body { padding: 1.15rem; flex: 1; display: flex; flex-direction: column; gap: 0.45rem; }
+    .card-top { display: flex; justify-content: space-between; align-items: center; }
+    .codigo { font-family: 'Syne', sans-serif; font-size: 1.15rem; font-weight: 700; color: #fff; }
+    .forma-tag { font-size: 0.78rem; color: var(--gold); text-transform: capitalize; }
+    .specs { font-size: 0.85rem; color: var(--muted); }
+    .colores { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0.4rem 0 0.8rem; }
+    .color-chip {
+      background: rgba(255,255,255,0.04); border: 1px solid var(--border);
+      color: #cbd5e1; font-size: 0.74rem; padding: 0.18rem 0.5rem; border-radius: 6px;
+    }
+    .btn-add {
+      margin-top: auto; width: 100%; padding: 0.6rem;
+      background: rgba(255,255,255,0.04); color: #fff;
+      border: 1px solid var(--border); border-radius: 10px;
+      font-family: inherit; font-size: 0.86rem; cursor: pointer;
+      transition: all 0.2s;
+    }
+    .btn-add:hover, .btn-add.added {
+      background: var(--gold-soft); border-color: var(--gold); color: var(--gold);
+    }
+
+    /* Botón flotante de selección / pedido */
+    .cart-float {
+      position: fixed; bottom: 24px; right: 24px; z-index: 60;
+      background: var(--gold); color: #05080c;
+      padding: 0.85rem 1.4rem; border-radius: 999px;
+      font-weight: 600; font-size: 0.95rem;
+      box-shadow: 0 10px 30px rgba(234, 179, 8, 0.35);
+      cursor: pointer; border: none; display: none; align-items: center; gap: 0.6rem;
+      transition: transform 0.2s;
+    }
+    .cart-float.visible { display: flex; }
+    .cart-float:hover { transform: scale(1.05); }
+
+    /* Modales (Zoom y Lista de Pedido) */
+    .modal {
+      display: none; position: fixed; inset: 0; z-index: 100;
+      background: rgba(5, 8, 12, 0.9); backdrop-filter: blur(10px);
+      justify-content: center; align-items: center; padding: 1.5rem;
+    }
+    .modal.active { display: flex; }
+    .modal img { max-width: 92vw; max-height: 86vh; border-radius: 14px; background: #fff; padding: 0.5rem; }
+    .drawer {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 18px; width: 100%; max-width: 480px; padding: 1.6rem;
+      max-height: 85vh; display: flex; flex-direction: column; gap: 1rem;
+    }
+    .drawer h3 { font-family: 'Syne', sans-serif; font-size: 1.3rem; }
+    .drawer-list { overflow-y: auto; flex: 1; display: flex; flex-direction: column; gap: 0.6rem; }
+    .drawer-item {
+      display: flex; justify-content: space-between; align-items: center;
+      background: #070b10; padding: 0.7rem 0.9rem; border-radius: 10px; border: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#" class="logo">OPTICA<span>STUDIO</span></a>
+    <div class="nav-links">
+      <a href="#catalogo">Colección</a>
+      <a href="#catalogo" onclick="filtrarPorForma('cat-eye')">Cat-Eye</a>
+      <a href="#catalogo" onclick="filtrarPorForma('aviador')">Aviador</a>
+      <a href="#catalogo" onclick="filtrarPorForma('redondo')">Redondos</a>
+    </div>
+    <button class="btn-gold" onclick="abrirPedido()">Seleccionados (<span id="navCount">0</span>)</button>
+  </nav>
+
+  <section class="hero">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="hero-content">
+      <div class="hero-tag">Catálogo Digital Centralizado</div>
+      <h1>Diseño Óptico Que Conecta Estilo y Precisión</h1>
+      <p>Explora cientos de armazones seleccionados por forma, material, calibre y proveedor en un solo lugar interactivo.</p>
+      <a href="#catalogo"><button class="btn-gold" style="padding: 0.8rem 2rem; font-size: 1rem;">Explorar Colección ↓</button></a>
+    </div>
+  </section>
+
+  <!-- Cinta infinita en movimiento -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <div class="marquee-item">Acetato Italiano <span class="marquee-dot"></span></div>
+      <div class="marquee-item">Titanio Ultraligero <span class="marquee-dot"></span></div>
+      <div class="marquee-item">Cat-Eye <span class="marquee-dot"></span></div>
+      <div class="marquee-item">Aviador Clásico <span class="marquee-dot"></span></div>
+      <div class="marquee-item">TR90 Flex <span class="marquee-dot"></span></div>
+      <div class="marquee-item">Colección Infantil <span class="marquee-dot"></span></div>
+      <div class="marquee-item">Metal Minimalista <span class="marquee-dot"></span></div>
+      <div class="marquee-item">Acetato Italiano <span class="marquee-dot"></span></div>
+      <div class="marquee-item">Titanio Ultraligero <span class="marquee-dot"></span></div>
+      <div class="marquee-item">Cat-Eye <span class="marquee-dot"></span></div>
+      <div class="marquee-item">Aviador Clásico <span class="marquee-dot"></span></div>
+      <div class="marquee-item">TR90 Flex <span class="marquee-dot"></span></div>
+      <div class="marquee-item">Colección Infantil <span class="marquee-dot"></span></div>
+      <div class="marquee-item">Metal Minimalista <span class="marquee-dot"></span></div>
+    </div>
+  </div>
+
+  <section class="controls-section" id="catalogo">
+    <div class="filter-bar">
+      <input type="text" id="buscador" placeholder="Buscar código, material o medida (ej. 48-19)...">
+      <select id="filtroProveedor"><option value="">Todos los proveedores</option></select>
+      <select id="filtroForma">
+        <option value="">Todas las formas</option>
+        <option value="cuadrado">Cuadrado</option>
+        <option value="rectangular">Rectangular</option>
+        <option value="redondo">Redondo</option>
+        <option value="aviador">Aviador</option>
+        <option value="cat-eye">Cat-Eye</option>
+        <option value="ovalado">Ovalado</option>
+      </select>
+      <select id="filtroMaterial">
+        <option value="">Todos los materiales</option>
+        <option value="acetato">Acetato</option>
+        <option value="metal">Metal</option>
+        <option value="flex">Flex / TR90</option>
+        <option value="titanio">Titanio</option>
+      </select>
+      <select id="filtroPublico">
+        <option value="">Todo público</option>
+        <option value="mujer">Mujer</option>
+        <option value="hombre">Hombre</option>
+        <option value="nino">Niño</option>
+        <option value="unisex">Unisex</option>
+      </select>
+      <button class="btn-clear" onclick="limpiarFiltros()">Limpiar</button>
+    </div>
+
+    <div class="status-bar">
+      <div id="contador">Cargando colección...</div>
+      <label class="toggle-client">
+        <input type="checkbox" onchange="document.body.classList.toggle('modo-cliente')">
+        Ocultar proveedor (Vista Cliente)
+      </label>
+    </div>
+  </section>
+
+  <div class="grid" id="grid"></div>
+
+  <button class="cart-float" id="cartFloat" onclick="abrirPedido()">
+    📋 Ver Selección (<span id="floatCount">0</span>)
+  </button>
+
+  <!-- Modal Zoom -->
+  <div class="modal" id="modalZoom" onclick="this.classList.remove('active')">
+    <img id="modalImg" src="" alt="Vista ampliada">
+  </div>
+
+  <!-- Modal Pedido -->
+  <div class="modal" id="modalPedido" onclick="if(event.target===this) this.classList.remove('active')">
+    <div class="drawer">
+      <div style="display:flex; justify-content:space-between; align-items:center;">
+        <h3>Modelos Seleccionados</h3>
+        <button onclick="document.getElementById('modalPedido').classList.remove('active')" style="background:none;border:none;color:#fff;font-size:1.4rem;cursor:pointer;">✕</button>
+      </div>
+      <div class="drawer-list" id="listaPedido"></div>
+      <button class="btn-gold" style="width:100%; padding:0.85rem; background:var(--gold); color:#05080c; font-weight:600;" onclick="copiarResumen()">
+        Copiar lista para WhatsApp / Pedido
+      </button>
+    </div>
+  </div>
+
+  <script>
+    let datos = [];
+    let seleccionados = new Map();
+
+    async function cargarCatalogo() {
+      const resp = await fetch('catalogo.json');
+      datos = await resp.json();
+
+      const proveedores = [...new Set(datos.map(d => d.proveedor).filter(Boolean))].sort();
+      const selProv = document.getElementById('filtroProveedor');
+      proveedores.forEach(p => {
+        const opt = document.createElement('option');
+        opt.value = p; opt.textContent = p;
+        selProv.appendChild(opt);
+      });
+
+      renderizar(datos);
+    }
+
+    function renderizar(lista) {
+      const grid = document.getElementById('grid');
+      document.getElementById('contador').textContent = `Mostrando ${lista.length} modelos disponibles`;
+
+      const mostrar = lista.slice(0, 160);
+      grid.innerHTML = mostrar.map((item, idx) => {
+        const idUnico = item.imagen;
+        const estaAgregado = seleccionados.has(idUnico);
+        return `
+          <div class="card">
+            <div class="img-box" onclick="abrirZoom('${item.imagen}')">
+              <span class="prov-pill">${item.proveedor || 'Importadora'}</span>
+              <img src="${item.imagen}" loading="lazy" alt="${item.codigo}">
+            </div>
+            <div class="card-body">
+              <div class="card-top">
+                <div class="codigo">${item.codigo || 'Sin código'}</div>
+                <span class="forma-tag">${item.forma || ''}</span>
+              </div>
+              <div class="specs">${item.material || 'Material estándar'} • ${item.publico || 'Unisex'} • ${item.medidas || ''}</div>
+              <div class="colores">
+                ${(item.colores || []).map(c => `<span class="color-chip">${c}</span>`).join('')}
+              </div>
+              <button class="btn-add ${estaAgregado ? 'added' : ''}" onclick="toggleSeleccion('${idUnico}', '${(item.codigo || 'Sin código').replace(/'/g, '')}', '${(item.proveedor || '').replace(/'/g, '')}', this)">
+                ${estaAgregado ? '✓ En tu selección' : '+ Agregar a selección'}
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function filtrar() {
+      const q = document.getElementById('buscador').value.toLowerCase();
+      const prov = document.getElementById('filtroProveedor').value;
+      const forma = document.getElementById('filtroForma').value;
+      const mat = document.getElementById('filtroMaterial').value;
+      const pub = document.getElementById('filtroPublico').value;
+
+      const filtrados = datos.filter(d => {
+        const matchQ = !q || (d.codigo && d.codigo.toLowerCase().includes(q)) || (d.medidas && d.medidas.toLowerCase().includes(q)) || (d.material && d.material.toLowerCase().includes(q));
+        const matchProv = !prov || d.proveedor === prov;
+        const matchForma = !forma || (d.forma && d.forma.toLowerCase() === forma);
+        const matchMat = !mat || (d.material && d.material.toLowerCase().includes(mat));
+        const matchPub = !pub || (d.publico && d.publico.toLowerCase().includes(pub));
+        return matchQ && matchProv && matchForma && matchMat && matchPub;
+      });
+      renderizar(filtrados);
+    }
+
+    function filtrarPorForma(f) {
+      document.getElementById('filtroForma').value = f;
+      filtrar();
+    }
+
+    function limpiarFiltros() {
+      document.getElementById('buscador').value = '';
+      document.getElementById('filtroProveedor').value = '';
+      document.getElementById('filtroForma').value = '';
+      document.getElementById('filtroMaterial').value = '';
+      document.getElementById('filtroPublico').value = '';
+      renderizar(datos);
+    }
+
+    function toggleSeleccion(id, codigo, proveedor, btn) {
+      if (seleccionados.has(id)) {
+        seleccionados.delete(id);
+        btn.classList.remove('added');
+        btn.textContent = '+ Agregar a selección';
+      } else {
+        seleccionados.set(id, { codigo, proveedor });
+        btn.classList.add('added');
+        btn.textContent = '✓ En tu selección';
+      }
+      actualizarContadores();
+    }
+
+    function actualizarContadores() {
+      const total = seleccionados.size;
+      document.getElementById('navCount').textContent = total;
+      document.getElementById('floatCount').textContent = total;
+      document.getElementById('cartFloat').classList.toggle('visible', total > 0);
+    }
+
+    function abrirPedido() {
+      const cont = document.getElementById('listaPedido');
+      if (seleccionados.size === 0) {
+        cont.innerHTML = '<p style="color:var(--muted);">Aún no has seleccionado modelos.</p>';
+      } else {
+        cont.innerHTML = Array.from(seleccionados.entries()).map(([id, info]) => `
+          <div class="drawer-item">
+            <div>
+              <strong>${info.codigo}</strong>
+              <div style="font-size:0.8rem; color:var(--muted);">${info.proveedor}</div>
+            </div>
+            <button onclick="seleccionados.delete('${id}'); actualizarContadores(); abrirPedido(); filtrar();" style="background:none;border:none;color:#ef4444;cursor:pointer;">Quitar</button>
+          </div>
+        `).join('');
+      }
+      document.getElementById('modalPedido').classList.add('active');
+    }
+
+    function copiarResumen() {
+      if (seleccionados.size === 0) return;
+      const lineas = Array.from(seleccionados.values()).map((i, idx) => `${idx + 1}. Modelo: ${i.codigo} (${i.proveedor})`);
+      navigator.clipboard.writeText("Hola, me interesan estos armazones:\n" + lineas.join("\n"));
+      alert("¡Lista copiada al portapapeles! Ya puedes pegarla en WhatsApp.");
+    }
+
+    function abrirZoom(src) {
+      document.getElementById('modalImg').src = src;
+      document.getElementById('modalZoom').classList.add('active');
+    }
+
+    ['buscador', 'filtroProveedor', 'filtroForma', 'filtroMaterial', 'filtroPublico'].forEach(id => {
+      document.getElementById(id).addEventListener(id === 'buscador' ? 'input' : 'change', filtrar);
+    });
+
+    cargarCatalogo();
+  </script>
+</body>
+</html>
