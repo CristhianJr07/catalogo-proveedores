@@ -4909,5 +4909,6357 @@
     "medidas": "53-18-141",
     "proveedor": "Importadora TLT",
     "imagen": "imagenes/TLT_FOTO_010.jpg"
+  },
+  {
+    "codigo": "GYS8005",
+    "colores": [
+      "C1",
+      "C3",
+      "C5"
+    ],
+    "forma": "cuadrado",
+    "material": "metal",
+    "publico": "mujer",
+    "medidas": "",
+    "proveedor": "Importadora Inochi",
+    "imagen": "imagenes/INOCHI_FOTO_004.jpg"
+  },
+  {
+    "codigo": "HT5261",
+    "colores": [
+      "C1",
+      "C5",
+      "C4",
+      "C6"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "desconocido",
+    "proveedor": "Importadora Inochi",
+    "imagen": "imagenes/INOCHI_FOTO_014.jpg"
+  },
+  {
+    "codigo": "ZH2517",
+    "colores": [
+      "Negro",
+      "Negro con naranja",
+      "Café",
+      "Rosa",
+      "Verde"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "",
+    "proveedor": "Importadora Inochi",
+    "imagen": "imagenes/INOCHI_FOTO_019.jpg"
+  },
+  {
+    "codigo": "HT5103",
+    "colores": [
+      "C3",
+      "C1",
+      "C4"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "desconocidas",
+    "proveedor": "Importadora Inochi",
+    "imagen": "imagenes/INOCHI_FOTO_021.jpg"
+  },
+  {
+    "codigo": "OP2638",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "54-20-145",
+    "proveedor": "Importadora TLT",
+    "imagen": "imagenes/TLT_FOTO_008.jpg"
+  },
+  {
+    "codigo": "ZR6217",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6"
+    ],
+    "forma": "cuadrado",
+    "material": "metal",
+    "publico": "unisex",
+    "medidas": "56-16-145",
+    "proveedor": "Importadora TLT",
+    "imagen": "imagenes/TLT_FOTO_013.jpg"
+  },
+  {
+    "codigo": "97776",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7"
+    ],
+    "forma": "cat-eye",
+    "material": "metal",
+    "publico": "mujer",
+    "medidas": "54[]18-140",
+    "proveedor": "Importadora TLT",
+    "imagen": "imagenes/TLT_FOTO_014.jpg"
+  },
+  {
+    "codigo": "ZR6206",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6"
+    ],
+    "forma": "rectangular",
+    "material": "metal",
+    "publico": "unisex",
+    "medidas": "54-17-143",
+    "proveedor": "Importadora TLT",
+    "imagen": "imagenes/TLT_FOTO_015.jpg"
+  },
+  {
+    "codigo": "96000",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C5",
+      "C13"
+    ],
+    "forma": "ovalado",
+    "material": "metal",
+    "publico": "mujer",
+    "medidas": "55[]18-145",
+    "proveedor": "Importadora TLT",
+    "imagen": "imagenes/TLT_FOTO_016.jpg"
+  },
+  {
+    "codigo": "97763",
+    "colores": [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c6",
+      "c7",
+      "c8"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "53-19-140",
+    "proveedor": "Importadora TLT",
+    "imagen": "imagenes/TLT_FOTO_017.jpg"
+  },
+  {
+    "codigo": "91515",
+    "colores": [
+      "C3",
+      "C4",
+      "C7",
+      "C8",
+      "C9",
+      "C10",
+      "C11",
+      "C15"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato y metal",
+    "publico": "mujer",
+    "medidas": "58-17-143",
+    "proveedor": "Importadora TLT",
+    "imagen": "imagenes/TLT_FOTO_018.jpg"
+  },
+  {
+    "codigo": "81121",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6"
+    ],
+    "forma": "rectangular",
+    "material": "TR90",
+    "publico": "unisex",
+    "medidas": "54-18-142",
+    "proveedor": "Importadora TLT",
+    "imagen": "imagenes/TLT_FOTO_021.jpg"
+  },
+  {
+    "codigo": "91398",
+    "colores": [
+      "C1",
+      "C3",
+      "C4",
+      "C5",
+      "C7",
+      "C8"
+    ],
+    "forma": "cat-eye",
+    "material": "metal",
+    "publico": "mujer",
+    "medidas": "54-16-145",
+    "proveedor": "Importadora TLT",
+    "imagen": "imagenes/TLT_FOTO_022.jpg"
+  },
+  {
+    "codigo": "WS-012",
+    "colores": [
+      "c1",
+      "c2",
+      "c3",
+      "c4"
+    ],
+    "forma": "aviador",
+    "material": "metal",
+    "publico": "unisex",
+    "medidas": "desconocido",
+    "proveedor": "Importadora TLT",
+    "imagen": "imagenes/TLT_FOTO_023.jpg"
+  },
+  {
+    "codigo": "WS-013",
+    "colores": [
+      "c1",
+      "c2",
+      "c3",
+      "c4"
+    ],
+    "forma": "cuadrado",
+    "material": "metal",
+    "publico": "unisex",
+    "medidas": "desconocido",
+    "proveedor": "Importadora TLT",
+    "imagen": "imagenes/TLT_FOTO_024.jpg"
+  },
+  {
+    "codigo": "NY-2890",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5"
+    ],
+    "forma": "rectangular",
+    "material": "metal",
+    "publico": "mujer",
+    "medidas": "Sin medidas",
+    "proveedor": "Importadora TLT",
+    "imagen": "imagenes/TLT_FOTO_026.jpg"
+  },
+  {
+    "codigo": "WS-014",
+    "colores": [
+      "c1",
+      "c2",
+      "c3",
+      "c4"
+    ],
+    "forma": "aviador",
+    "material": "metal",
+    "publico": "unisex",
+    "medidas": "desconocidas",
+    "proveedor": "Importadora TLT",
+    "imagen": "imagenes/TLT_FOTO_027.jpg"
+  },
+  {
+    "codigo": "97706",
+    "colores": [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5",
+      "c6",
+      "c7",
+      "c8"
+    ],
+    "forma": "cat-eye",
+    "material": "metal",
+    "publico": "mujer",
+    "medidas": "55-19-141",
+    "proveedor": "Importadora TLT",
+    "imagen": "imagenes/TLT_FOTO_028.jpg"
+  },
+  {
+    "codigo": "OP2601",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "55[]19-145",
+    "proveedor": "Importadora TLT",
+    "imagen": "imagenes/TLT_FOTO_029.jpg"
+  },
+  {
+    "codigo": "NY-2890",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5"
+    ],
+    "forma": "rectangular",
+    "material": "metal",
+    "publico": "mujer",
+    "medidas": "sin medidas",
+    "proveedor": "Importadora TLT",
+    "imagen": "imagenes/TLT_FOTO_031.jpg"
+  },
+  {
+    "codigo": "Sin código",
+    "colores": [
+      "negro",
+      "gris",
+      "marron",
+      "azul",
+      "estampado floral"
+    ],
+    "forma": "rectangular",
+    "material": "sintetico",
+    "publico": "unisex",
+    "medidas": "no especificado",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_ACCESORIOS_p1.jpg"
+  },
+  {
+    "codigo": "Sin código",
+    "colores": [
+      "fucsia",
+      "negro",
+      "gris"
+    ],
+    "forma": "cuadrado",
+    "material": "microfibra",
+    "publico": "unisex",
+    "medidas": "Sin medidas",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_ACCESORIOS_p2.jpg"
+  },
+  {
+    "codigo": "Sin código",
+    "colores": [
+      "rosa",
+      "blanco",
+      "negro"
+    ],
+    "forma": "rectangular",
+    "material": "plástico",
+    "publico": "unisex",
+    "medidas": "desconocidas",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_ACCESORIOS_p3.jpg"
+  },
+  {
+    "codigo": "Sin código",
+    "colores": [
+      "Blanco",
+      "Negro"
+    ],
+    "forma": "rectangular",
+    "material": "plástico",
+    "publico": "unisex",
+    "medidas": "Sin medidas",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_ACCESORIOS_p4.jpg"
+  },
+  {
+    "codigo": "Sin código",
+    "colores": [
+      "rojo",
+      "cafe",
+      "morado",
+      "negro",
+      "azul",
+      "ambar"
+    ],
+    "forma": "otro",
+    "material": "cuero y cuentas",
+    "publico": "unisex",
+    "medidas": "estándar",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_ACCESORIOS_p5.jpg"
+  },
+  {
+    "codigo": "Sin código",
+    "colores": [
+      "Negro"
+    ],
+    "forma": "ovalado",
+    "material": "Textil",
+    "publico": "unisex",
+    "medidas": "Estándar",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_ACCESORIOS_p6.jpg"
+  },
+  {
+    "codigo": "Sin código",
+    "colores": [
+      "Negro"
+    ],
+    "forma": "rectangular",
+    "material": "tela",
+    "publico": "unisex",
+    "medidas": "desconocidas",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_ACCESORIOS_p7.jpg"
+  },
+  {
+    "codigo": "12145",
+    "colores": [
+      "m.black",
+      "polarized grey",
+      "brown",
+      "night vision",
+      "gradient grey",
+      "silver revo"
+    ],
+    "forma": "rectangular",
+    "material": "plástico",
+    "publico": "unisex",
+    "medidas": "55-19-146",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_CLIP_ON_5_CAMBIOS_p1.jpg"
+  },
+  {
+    "codigo": "12146",
+    "colores": [
+      "m.black"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "54-18-146",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_CLIP_ON_5_CAMBIOS_p2.jpg"
+  },
+  {
+    "codigo": "12147",
+    "colores": [
+      "polarized grey",
+      "gradient grey",
+      "G15",
+      "ice blue revo",
+      "night vision"
+    ],
+    "forma": "rectangular",
+    "material": "plástico",
+    "publico": "unisex",
+    "medidas": "56-18-146",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_CLIP_ON_5_CAMBIOS_p3.jpg"
+  },
+  {
+    "codigo": "12148",
+    "colores": [
+      "negro mate"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "54-17-146",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_CLIP_ON_5_CAMBIOS_p4.jpg"
+  },
+  {
+    "codigo": "12160",
+    "colores": [
+      "m.black",
+      "pink revo",
+      "silver revo",
+      "gra.red",
+      "gra.grey",
+      "polarized grey"
+    ],
+    "forma": "redondo",
+    "material": "TR90",
+    "publico": "unisex",
+    "medidas": "50-20-146",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_CLIP_ON_5_CAMBIOS_p5.jpg"
+  },
+  {
+    "codigo": "12173",
+    "colores": [
+      "polarized grey",
+      "gra.purple",
+      "gra.grey",
+      "ice blue revo",
+      "night vision"
+    ],
+    "forma": "rectangular",
+    "material": "TR90",
+    "publico": "unisex",
+    "medidas": "53-16-147",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_CLIP_ON_5_CAMBIOS_p6.jpg"
+  },
+  {
+    "codigo": "12174",
+    "colores": [
+      "negro"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "57-17-146",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_CLIP_ON_5_CAMBIOS_p7.jpg"
+  },
+  {
+    "codigo": "12181",
+    "colores": [
+      "polarized grey",
+      "gradient brown",
+      "G15",
+      "gradient grey",
+      "night vision"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "53-20-143",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_CLIP_ON_5_CAMBIOS_p8.jpg"
+  },
+  {
+    "codigo": "12184",
+    "colores": [
+      "polarized grey",
+      "night vision",
+      "gradient brown",
+      "gradient grey",
+      "grey/pink/l.blue"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "51-19-143",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_CLIP_ON_5_CAMBIOS_p9.jpg"
+  },
+  {
+    "codigo": "12185",
+    "colores": [
+      "polarized grey",
+      "night vision",
+      "gradient brown",
+      "gradient grey",
+      "gradient blue"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "55-18-143",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_CLIP_ON_5_CAMBIOS_p10.jpg"
+  },
+  {
+    "codigo": "12186",
+    "colores": [
+      "polarized grey",
+      "night vision",
+      "blue/pink",
+      "grey/pink/l.blue",
+      "gradient brown"
+    ],
+    "forma": "redondo",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "50-19-143",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_CLIP_ON_5_CAMBIOS_p11.jpg"
+  },
+  {
+    "codigo": "12208",
+    "colores": [
+      "negro",
+      "polarized grey",
+      "progressive green",
+      "progressive gray",
+      "progressive blue",
+      "night vision"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "52-19-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_CLIP_ON_5_CAMBIOS_p12.jpg"
+  },
+  {
+    "codigo": "12215",
+    "colores": [
+      "polarized grey",
+      "grey pink",
+      "blue orange",
+      "night vision",
+      "brown"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "54-19-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_CLIP_ON_5_CAMBIOS_p13.jpg"
+  },
+  {
+    "codigo": "12217",
+    "colores": [
+      "polarized grey",
+      "brown",
+      "ice blue",
+      "night vision",
+      "gradient grey"
+    ],
+    "forma": "rectangular",
+    "material": "desconocido",
+    "publico": "unisex",
+    "medidas": "54-18-148",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_CLIP_ON_5_CAMBIOS_p14.jpg"
+  },
+  {
+    "codigo": "2509A",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "cuadrado",
+    "material": "TR90",
+    "publico": "unisex",
+    "medidas": "55-18-147",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_CLIP_ON_5_CAMBIOS_p15.jpg"
+  },
+  {
+    "codigo": "2508T",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "cuadrado",
+    "material": "TR90",
+    "publico": "unisex",
+    "medidas": "54-18-141",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_CLIP_ON_5_CAMBIOS_p16.jpg"
+  },
+  {
+    "codigo": "TR1206",
+    "colores": [
+      "negro",
+      "gris",
+      "transparente",
+      "carey"
+    ],
+    "forma": "rectangular",
+    "material": "TR90",
+    "publico": "unisex",
+    "medidas": "58-17-147",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_CLIP_ON_5_CAMBIOS_p17.jpg"
+  },
+  {
+    "codigo": "9506A",
+    "colores": [
+      "negro",
+      "azul",
+      "amarillo",
+      "degradado"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "52-19-138",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_CLIP_ON_5_CAMBIOS_p18.jpg"
+  },
+  {
+    "codigo": "9507A",
+    "colores": [
+      "negro",
+      "degradado",
+      "amarillo",
+      "marron",
+      "azul"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "52-18-138",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_CLIP_ON_5_CAMBIOS_p19.jpg"
+  },
+  {
+    "codigo": "2375",
+    "colores": [
+      "negro",
+      "gris",
+      "azul",
+      "amarillo",
+      "cafe"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato y metal",
+    "publico": "unisex",
+    "medidas": "55-17-146",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_CLIP_ON_5_CAMBIOS_p20.jpg"
+  },
+  {
+    "codigo": "3312A",
+    "colores": [
+      "gris",
+      "negro",
+      "azul",
+      "cafe",
+      "amarillo"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "58-20-150",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_CLIP_ON_5_CAMBIOS_p21.jpg"
+  },
+  {
+    "codigo": "3306TC",
+    "colores": [
+      "Negro",
+      "Degradado negro",
+      "Transparente",
+      "Degradado marrón"
+    ],
+    "forma": "aviador",
+    "material": "acetato/metal",
+    "publico": "unisex",
+    "medidas": "52-17-141",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_CLIP_ON_5_CAMBIOS_p22.jpg"
+  },
+  {
+    "codigo": "2380",
+    "colores": [
+      "negro",
+      "gris",
+      "azul",
+      "marron",
+      "amarillo"
+    ],
+    "forma": "aviador",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "57-16-140",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_CLIP_ON_5_CAMBIOS_p23.jpg"
+  },
+  {
+    "codigo": "2381",
+    "colores": [
+      "negro",
+      "gris",
+      "azul",
+      "marron",
+      "amarillo"
+    ],
+    "forma": "aviador",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "54-18-140",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_CLIP_ON_5_CAMBIOS_p24.jpg"
+  },
+  {
+    "codigo": "GG-001",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "60-15-137",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_DEPORT_ANTIPARRAS_p1.jpg"
+  },
+  {
+    "codigo": "GG-002",
+    "colores": [
+      "negro"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "59-17-125",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_DEPORT_ANTIPARRAS_p2.jpg"
+  },
+  {
+    "codigo": "GG-003",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "57-21-120",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_DEPORT_ANTIPARRAS_p3.jpg"
+  },
+  {
+    "codigo": "GG-004",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "57-15-130",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_DEPORT_ANTIPARRAS_p4.jpg"
+  },
+  {
+    "codigo": "GG-005",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "56-15-120",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_DEPORT_ANTIPARRAS_p5.jpg"
+  },
+  {
+    "codigo": "GG-006",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "57-22-130",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_DEPORT_ANTIPARRAS_p6.jpg"
+  },
+  {
+    "codigo": "GG-007",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "60-17-130",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_DEPORT_ANTIPARRAS_p7.jpg"
+  },
+  {
+    "codigo": "GG-008",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "53-23-130",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_DEPORT_ANTIPARRAS_p8.jpg"
+  },
+  {
+    "codigo": "GG-009",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "58-18-130",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_DEPORT_ANTIPARRAS_p9.jpg"
+  },
+  {
+    "codigo": "GG-011",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "65-17-130",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_DEPORT_ANTIPARRAS_p10.jpg"
+  },
+  {
+    "codigo": "GG-012",
+    "colores": [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "58-20-135",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_DEPORT_ANTIPARRAS_p11.jpg"
+  },
+  {
+    "codigo": "GG-013",
+    "colores": [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "forma": "rectangular",
+    "material": "acetato y metal",
+    "publico": "unisex",
+    "medidas": "62-16-135",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_DEPORT_ANTIPARRAS_p12.jpg"
+  },
+  {
+    "codigo": "GG-014",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "58-17-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_DEPORT_ANTIPARRAS_p13.jpg"
+  },
+  {
+    "codigo": "GG-015",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "57-15-130",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_DEPORT_ANTIPARRAS_p14.jpg"
+  },
+  {
+    "codigo": "G-DK2",
+    "colores": [
+      "Negro",
+      "Negro/Azul",
+      "Azul/Rojo",
+      "Azul"
+    ],
+    "forma": "rectangular",
+    "material": "plástico",
+    "publico": "unisex",
+    "medidas": "43-25-117",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_DEPORT_ANTIPARRAS_p15.jpg"
+  },
+  {
+    "codigo": "G-DK4",
+    "colores": [
+      "negro y amarillo",
+      "negro",
+      "negro y azul",
+      "negro y rojo"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "43-25-123",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_DEPORT_ANTIPARRAS_p16.jpg"
+  },
+  {
+    "codigo": "L011 Kids",
+    "colores": [
+      "Negro",
+      "Azul"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "nino",
+    "medidas": "47-21",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_DEPORT_ANTIPARRAS_p17.jpg"
+  },
+  {
+    "codigo": "L011 Kids",
+    "colores": [
+      "Rojo",
+      "Negro"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "nino",
+    "medidas": "47-21",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_DEPORT_ANTIPARRAS_p18.jpg"
+  },
+  {
+    "codigo": "L013 Kids",
+    "colores": [
+      "Negro",
+      "Morado",
+      "Amarillo",
+      "Azul"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "nino",
+    "medidas": "46-15",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_DEPORT_ANTIPARRAS_p19.jpg"
+  },
+  {
+    "codigo": "BVD L005",
+    "colores": [
+      "Negro"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "60-23",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_DEPORT_ANTIPARRAS_p20.jpg"
+  },
+  {
+    "codigo": "GS006",
+    "colores": [
+      "negro",
+      "transparente",
+      "celeste",
+      "gris"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "55-18",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_DEPORT_ANTIPARRAS_p21.jpg"
+  },
+  {
+    "codigo": "GS007",
+    "colores": [
+      "Negro",
+      "Negro con rojo"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "52-20",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_DEPORT_ANTIPARRAS_p22.jpg"
+  },
+  {
+    "codigo": "GS007",
+    "colores": [
+      "Transparente/Rojo",
+      "Transparente/Azul",
+      "Transparente"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "52-20",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_DEPORT_ANTIPARRAS_p23.jpg"
+  },
+  {
+    "codigo": "GS009",
+    "colores": [
+      "negro/verde",
+      "azul/transparente",
+      "negro/rojo"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "56-22",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_DEPORT_ANTIPARRAS_p24.jpg"
+  },
+  {
+    "codigo": "GS009",
+    "colores": [
+      "transparente",
+      "rojo",
+      "negro"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "56-22",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_DEPORT_ANTIPARRAS_p25.jpg"
+  },
+  {
+    "codigo": "GS016",
+    "colores": [
+      "Negro",
+      "Transparente",
+      "Negro con rojo"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "54-20",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_DEPORT_ANTIPARRAS_p26.jpg"
+  },
+  {
+    "codigo": "GW2105",
+    "colores": [
+      "Anaranjado",
+      "Azul",
+      "Verde",
+      "Rosado"
+    ],
+    "forma": "redondo",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "52-18-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_ACETATO_p1.jpg"
+  },
+  {
+    "codigo": "GW2105",
+    "colores": [
+      "Blanco",
+      "Negro",
+      "Rojo",
+      "Transparente",
+      "Beige"
+    ],
+    "forma": "redondo",
+    "material": "Acetato",
+    "publico": "unisex",
+    "medidas": "53-18-140",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_ACETATO_p2.jpg"
+  },
+  {
+    "codigo": "GW2110",
+    "colores": [
+      "morado",
+      "rojo",
+      "lila"
+    ],
+    "forma": "redondo",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "52-18-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_ACETATO_p3.jpg"
+  },
+  {
+    "codigo": "GM22001",
+    "colores": [
+      "negro mate",
+      "azul",
+      "transparente",
+      "negro brillo"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "60-19-150",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_ACETATO_p4.jpg"
+  },
+  {
+    "codigo": "GW2101",
+    "colores": [
+      "carey",
+      "fucsia",
+      "marron",
+      "carey oscuro",
+      "negro"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "53-18-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_ACETATO_p5.jpg"
+  },
+  {
+    "codigo": "GW2102",
+    "colores": [
+      "Carey claro",
+      "Carey",
+      "Carey verdoso",
+      "Carey oscuro",
+      "Negro con carey"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "53-18-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_ACETATO_p6.jpg"
+  },
+  {
+    "codigo": "GW2103",
+    "colores": [
+      "carey verde",
+      "carey gris",
+      "carey marron",
+      "carey rosado",
+      "carey claro"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "54-17-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_ACETATO_p7.jpg"
+  },
+  {
+    "codigo": "GW2104",
+    "colores": [
+      "Carey oscuro",
+      "Gris",
+      "Carey claro",
+      "Carey",
+      "Carey con negro"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "53-17-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_ACETATO_p8.jpg"
+  },
+  {
+    "codigo": "GW2108",
+    "colores": [
+      "azul",
+      "vino",
+      "azul claro"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "54-17-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_ACETATO_p9.jpg"
+  },
+  {
+    "codigo": "GW2109",
+    "colores": [
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C06",
+      "C01"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "55-17-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_ACETATO_p10.jpg"
+  },
+  {
+    "codigo": "GW2112",
+    "colores": [
+      "rosa",
+      "morado",
+      "vino",
+      "gris"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "55-17-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_ACETATO_p11.jpg"
+  },
+  {
+    "codigo": "RA24001",
+    "colores": [
+      "negro",
+      "negro mate",
+      "gris transparente",
+      "azul transparente",
+      "carey"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "56-18-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_ACETATO_p12.jpg"
+  },
+  {
+    "codigo": "RA24003",
+    "colores": [
+      "Negro brillante",
+      "Azul",
+      "Carey",
+      "Transparente",
+      "Negro mate"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "54-19-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_ACETATO_p13.jpg"
+  },
+  {
+    "codigo": "RA24004",
+    "colores": [
+      "Carey",
+      "Negro",
+      "Gris",
+      "Transparente",
+      "Azul"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "52-18-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_ACETATO_p14.jpg"
+  },
+  {
+    "codigo": "RA24005",
+    "colores": [
+      "gris",
+      "negro",
+      "azul",
+      "carey",
+      "negro"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "55-17-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_ACETATO_p15.jpg"
+  },
+  {
+    "codigo": "RA24006",
+    "colores": [
+      "carey",
+      "negro",
+      "azul",
+      "gris"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "54-17-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_ACETATO_p16.jpg"
+  },
+  {
+    "codigo": "RA24007",
+    "colores": [
+      "negro",
+      "azul",
+      "gris",
+      "carey"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "53-20-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_ACETATO_p17.jpg"
+  },
+  {
+    "codigo": "RA24008",
+    "colores": [
+      "Negro",
+      "Azul"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "57-17-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_ACETATO_p18.jpg"
+  },
+  {
+    "codigo": "RA24009",
+    "colores": [
+      "Negro",
+      "Azul",
+      "Gris"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "hombre",
+    "medidas": "58-17-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_ACETATO_p19.jpg"
+  },
+  {
+    "codigo": "RA24010",
+    "colores": [
+      "Negro",
+      "Gris degradado",
+      "Carey"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "58-17-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_ACETATO_p20.jpg"
+  },
+  {
+    "codigo": "AC36505",
+    "colores": [
+      "Negro",
+      "Azul"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "hombre",
+    "medidas": "50-19-140",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_ACETATO_p21.jpg"
+  },
+  {
+    "codigo": "LM81001",
+    "colores": [
+      "Rojo",
+      "Rosado",
+      "Morado"
+    ],
+    "forma": "redondo",
+    "material": "Acetato",
+    "publico": "mujer",
+    "medidas": "52-21-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_ACETATO_p22.jpg"
+  },
+  {
+    "codigo": "LM81002",
+    "colores": [
+      "rosado",
+      "rojo",
+      "morado"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "52-19-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_ACETATO_p23.jpg"
+  },
+  {
+    "codigo": "LM81003",
+    "colores": [
+      "C6",
+      "C2",
+      "C3"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "54-17-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_ACETATO_p24.jpg"
+  },
+  {
+    "codigo": "LM81004",
+    "colores": [
+      "C3",
+      "C1",
+      "C4"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "55-17-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_ACETATO_p25.jpg"
+  },
+  {
+    "codigo": "LM81005",
+    "colores": [
+      "C3",
+      "C2",
+      "C4"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "53-17-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_ACETATO_p26.jpg"
+  },
+  {
+    "codigo": "LM81006",
+    "colores": [
+      "C4",
+      "C2",
+      "C3"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "55-18-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_ACETATO_p27.jpg"
+  },
+  {
+    "codigo": "LM81007",
+    "colores": [
+      "C5",
+      "C2",
+      "C4"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "55-17-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_ACETATO_p28.jpg"
+  },
+  {
+    "codigo": "LM81008",
+    "colores": [
+      "verde",
+      "azul",
+      "morado"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "54-18-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_ACETATO_p29.jpg"
+  },
+  {
+    "codigo": "LM81009",
+    "colores": [
+      "verde",
+      "azul",
+      "morado"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "56-18-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_ACETATO_p30.jpg"
+  },
+  {
+    "codigo": "LM81010",
+    "colores": [
+      "morado",
+      "turquesa",
+      "azul"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "54-17-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_ACETATO_p31.jpg"
+  },
+  {
+    "codigo": "LM81011",
+    "colores": [
+      "turquesa",
+      "morado",
+      "azul"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "54-17-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_ACETATO_p32.jpg"
+  },
+  {
+    "codigo": "LM81012",
+    "colores": [
+      "celeste",
+      "verde",
+      "beige"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "55-17-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_ACETATO_p33.jpg"
+  },
+  {
+    "codigo": "LM81013",
+    "colores": [
+      "verde",
+      "azul",
+      "beige"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "55-18-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_ACETATO_p34.jpg"
+  },
+  {
+    "codigo": "LM81014",
+    "colores": [
+      "Azul",
+      "Transparente",
+      "Verde"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "54-17-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_ACETATO_p35.jpg"
+  },
+  {
+    "codigo": "LM81016",
+    "colores": [
+      "Verde",
+      "Azul",
+      "Morado"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "55-18-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_ACETATO_p36.jpg"
+  },
+  {
+    "codigo": "LM81017",
+    "colores": [
+      "Azul",
+      "Celeste",
+      "Morado"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "54-17-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_ACETATO_p37.jpg"
+  },
+  {
+    "codigo": "LM83002",
+    "colores": [
+      "C2",
+      "C3"
+    ],
+    "forma": "aviador",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "55-18-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_ACETATO_p38.jpg"
+  },
+  {
+    "codigo": "LM83003",
+    "colores": [
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "54-18-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_ACETATO_p39.jpg"
+  },
+  {
+    "codigo": "LM83006",
+    "colores": [
+      "C3"
+    ],
+    "forma": "aviador",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "56-17-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_ACETATO_p40.jpg"
+  },
+  {
+    "codigo": "LM83008",
+    "colores": [
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "aviador",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "55-17-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_ACETATO_p41.jpg"
+  },
+  {
+    "codigo": "AM2009",
+    "colores": [
+      "C8",
+      "C2",
+      "C1",
+      "C4",
+      "C3"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "52-18-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_ACETATO_p42.jpg"
+  },
+  {
+    "codigo": "G21001",
+    "colores": [
+      "rojo",
+      "amarillo",
+      "coral",
+      "verde"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "52-20-146",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p1.jpg"
+  },
+  {
+    "codigo": "G21001",
+    "colores": [
+      "gris camuflaje",
+      "verde camuflaje",
+      "blanco y verde camuflaje",
+      "carey"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "52-20-146",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p2.jpg"
+  },
+  {
+    "codigo": "G21001",
+    "colores": [
+      "rojo",
+      "gris",
+      "marron",
+      "verde"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "52-20-146",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p3.jpg"
+  },
+  {
+    "codigo": "G21002",
+    "colores": [
+      "naranja",
+      "rojo",
+      "carey"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "54-17-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p4.jpg"
+  },
+  {
+    "codigo": "G21002",
+    "colores": [
+      "verde camuflaje",
+      "blanco camuflaje",
+      "gris camuflaje"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "54-17-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p5.jpg"
+  },
+  {
+    "codigo": "G21002",
+    "colores": [
+      "gris oscuro",
+      "gris claro",
+      "rojo",
+      "marrón",
+      "verde"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "54-17-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p6.jpg"
+  },
+  {
+    "codigo": "G21005",
+    "colores": [
+      "gris",
+      "naranja",
+      "carey",
+      "rojo"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "57-18-146",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p7.jpg"
+  },
+  {
+    "codigo": "G21005",
+    "colores": [
+      "gris oscuro",
+      "verde camuflado",
+      "carey",
+      "gris claro",
+      "blanco con verde"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "hombre",
+    "medidas": "57-18-146",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p8.jpg"
+  },
+  {
+    "codigo": "XP120001",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "hombre",
+    "medidas": "52-17-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p9.jpg"
+  },
+  {
+    "codigo": "XP120002",
+    "colores": [
+      "Negro",
+      "Negro con rojo",
+      "Negro con beige",
+      "Marrón",
+      "Azul"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "hombre",
+    "medidas": "50-17-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p10.jpg"
+  },
+  {
+    "codigo": "XP120003",
+    "colores": [
+      "C1",
+      "C3",
+      "C4",
+      "C5"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "52-18-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p11.jpg"
+  },
+  {
+    "codigo": "XP120004",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "hombre",
+    "medidas": "52-16-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p12.jpg"
+  },
+  {
+    "codigo": "XP120005",
+    "colores": [
+      "negro con carey",
+      "negro",
+      "azul",
+      "negro con rojo",
+      "azul oscuro"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "52-16-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p13.jpg"
+  },
+  {
+    "codigo": "G2101",
+    "colores": [
+      "negro",
+      "azul",
+      "cafe"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "53-16-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p14.jpg"
+  },
+  {
+    "codigo": "G2102",
+    "colores": [
+      "negro",
+      "azul",
+      "negro mate",
+      "negro con rojo"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "51-16-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p15.jpg"
+  },
+  {
+    "codigo": "G2103",
+    "colores": [
+      "negro con rojo",
+      "azul marino",
+      "cafe",
+      "negro",
+      "negro mate"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "56-16-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p16.jpg"
+  },
+  {
+    "codigo": "G2104",
+    "colores": [
+      "azul",
+      "gris",
+      "negro",
+      "cafe",
+      "vino"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "53-15-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p17.jpg"
+  },
+  {
+    "codigo": "G2105",
+    "colores": [
+      "Negro",
+      "Azul",
+      "Vinotinto",
+      "Cafe"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "51-16-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p18.jpg"
+  },
+  {
+    "codigo": "G2106",
+    "colores": [
+      "marron",
+      "negro",
+      "gris",
+      "azul",
+      "negro/rojo"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "53-16-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p19.jpg"
+  },
+  {
+    "codigo": "G2107",
+    "colores": [
+      "negro con rojo",
+      "negro mate",
+      "gris",
+      "azul marino",
+      "cafe"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "hombre",
+    "medidas": "55-17-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p20.jpg"
+  },
+  {
+    "codigo": "G2108",
+    "colores": [
+      "gris oscuro",
+      "negro con rojo",
+      "gris claro",
+      "azul marino",
+      "negro"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "55-16-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p21.jpg"
+  },
+  {
+    "codigo": "G2109",
+    "colores": [
+      "Negro",
+      "Azul",
+      "Negro con rojo",
+      "Gris"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "53-17-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p22.jpg"
+  },
+  {
+    "codigo": "G2110",
+    "colores": [
+      "negro",
+      "azul marino",
+      "negro mate",
+      "negro",
+      "negro con detalles"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "53-16-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p23.jpg"
+  },
+  {
+    "codigo": "G2111",
+    "colores": [
+      "negro",
+      "negro con rojo",
+      "azul",
+      "negro",
+      "carey"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "hombre",
+    "medidas": "54-15-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p24.jpg"
+  },
+  {
+    "codigo": "G2112",
+    "colores": [
+      "Negro",
+      "Azul",
+      "Negro/Rojo",
+      "Gris",
+      "Marrón"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "hombre",
+    "medidas": "51-16-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p25.jpg"
+  },
+  {
+    "codigo": "GA-CP-201",
+    "colores": [
+      "negro mate",
+      "marron",
+      "negro brillo"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "hombre",
+    "medidas": "53-17-140",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p26.jpg"
+  },
+  {
+    "codigo": "GA-CP-202",
+    "colores": [
+      "Negro brillante",
+      "Cafe",
+      "Azul",
+      "Negro mate"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "51-17-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p27.jpg"
+  },
+  {
+    "codigo": "GA-CP-203",
+    "colores": [
+      "negro mate",
+      "marron",
+      "azul",
+      "negro brillante"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "54-14-140",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p28.jpg"
+  },
+  {
+    "codigo": "GA-CP-205",
+    "colores": [
+      "C2"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "54-18-128",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p29.jpg"
+  },
+  {
+    "codigo": "GA-CP-206",
+    "colores": [
+      "negro mate",
+      "azul",
+      "negro brillante"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "50-18-140",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p30.jpg"
+  },
+  {
+    "codigo": "GA-CP-208",
+    "colores": [
+      "Negro mate",
+      "Negro brillante",
+      "Cafe",
+      "Azul"
+    ],
+    "forma": "rectangular",
+    "material": "Acetato",
+    "publico": "unisex",
+    "medidas": "54-16-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p31.jpg"
+  },
+  {
+    "codigo": "GA-CP-211",
+    "colores": [
+      "azul",
+      "negro"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "niño",
+    "medidas": "47-16-130",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p32.jpg"
+  },
+  {
+    "codigo": "GA-CP-213",
+    "colores": [
+      "Negro veteado",
+      "Negro mate",
+      "Rojo veteado",
+      "Azul veteado"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "52-17-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p33.jpg"
+  },
+  {
+    "codigo": "GA-CP-217",
+    "colores": [
+      "azul",
+      "negro",
+      "negro y morado",
+      "cafe"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "53-16-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p34.jpg"
+  },
+  {
+    "codigo": "GA-CP-219",
+    "colores": [
+      "marron",
+      "azul",
+      "negro"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "53-17-135",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p35.jpg"
+  },
+  {
+    "codigo": "GA-CP-220",
+    "colores": [
+      "morado",
+      "vino",
+      "negro"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "53-15-149",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p36.jpg"
+  },
+  {
+    "codigo": "TR8801",
+    "colores": [
+      "C3",
+      "C4",
+      "C2",
+      "C1"
+    ],
+    "forma": "rectangular",
+    "material": "TR90",
+    "publico": "hombre",
+    "medidas": "50-17-135",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p37.jpg"
+  },
+  {
+    "codigo": "TR8802",
+    "colores": [
+      "C1",
+      "C3",
+      "C4"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "49-17-135",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p38.jpg"
+  },
+  {
+    "codigo": "TR8803",
+    "colores": [
+      "C3",
+      "C4",
+      "C5",
+      "C1"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "52-18-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p39.jpg"
+  },
+  {
+    "codigo": "TR8805",
+    "colores": [
+      "C4",
+      "C3",
+      "C1",
+      "C2"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "hombre",
+    "medidas": "54-17-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p40.jpg"
+  },
+  {
+    "codigo": "TR8806",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "rectangular",
+    "material": "TR90",
+    "publico": "unisex",
+    "medidas": "52-17-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p41.jpg"
+  },
+  {
+    "codigo": "TR8807",
+    "colores": [
+      "C4",
+      "C2",
+      "C1",
+      "C7"
+    ],
+    "forma": "rectangular",
+    "material": "TR90",
+    "publico": "unisex",
+    "medidas": "53-16-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p42.jpg"
+  },
+  {
+    "codigo": "TR8808",
+    "colores": [
+      "gris",
+      "negro",
+      "marrón",
+      "azul"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "52-18-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p43.jpg"
+  },
+  {
+    "codigo": "TR8809",
+    "colores": [
+      "C4",
+      "C2",
+      "C1"
+    ],
+    "forma": "rectangular",
+    "material": "TR90",
+    "publico": "unisex",
+    "medidas": "52-17-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_HOMBRE_CP_p44.jpg"
+  },
+  {
+    "codigo": "G-A21008",
+    "colores": [
+      "C01",
+      "C02",
+      "C04"
+    ],
+    "forma": "rectangular",
+    "material": "metal",
+    "publico": "unisex",
+    "medidas": "60-18-148",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_METALICO_p1.jpg"
+  },
+  {
+    "codigo": "G16",
+    "colores": [
+      "negro",
+      "azul",
+      "verde",
+      "rojo"
+    ],
+    "forma": "rectangular",
+    "material": "metal y acetato",
+    "publico": "unisex",
+    "medidas": "56-17-140",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_METALICO_p2.jpg"
+  },
+  {
+    "codigo": "G16",
+    "colores": [
+      "negro y amarillo",
+      "azul marino y amarillo",
+      "azul marino y rojo",
+      "azul marino y naranja"
+    ],
+    "forma": "rectangular",
+    "material": "metal",
+    "publico": "unisex",
+    "medidas": "54-17-140",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_METALICO_p3.jpg"
+  },
+  {
+    "codigo": "G21",
+    "colores": [
+      "rojo",
+      "azul",
+      "verde"
+    ],
+    "forma": "rectangular",
+    "material": "desconocido",
+    "publico": "unisex",
+    "medidas": "59-18-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_METALICO_p4.jpg"
+  },
+  {
+    "codigo": "G22",
+    "colores": [
+      "Rojo",
+      "Azul",
+      "Verde"
+    ],
+    "forma": "rectangular",
+    "material": "metal",
+    "publico": "hombre",
+    "medidas": "57-19-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_METALICO_p5.jpg"
+  },
+  {
+    "codigo": "G23",
+    "colores": [
+      "rojo",
+      "azul",
+      "verde"
+    ],
+    "forma": "rectangular",
+    "material": "metal",
+    "publico": "unisex",
+    "medidas": "57-16-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_METALICO_p6.jpg"
+  },
+  {
+    "codigo": "8031",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "rectangular",
+    "material": "metal",
+    "publico": "unisex",
+    "medidas": "52-17-140",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_METALICO_p7.jpg"
+  },
+  {
+    "codigo": "8032",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "rectangular",
+    "material": "metal",
+    "publico": "unisex",
+    "medidas": "51-18-140",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_METALICO_p8.jpg"
+  },
+  {
+    "codigo": "8033",
+    "colores": [
+      "C1",
+      "C3",
+      "C2"
+    ],
+    "forma": "rectangular",
+    "material": "metal",
+    "publico": "unisex",
+    "medidas": "51-17-140",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_METALICO_p9.jpg"
+  },
+  {
+    "codigo": "8034",
+    "colores": [
+      "C1",
+      "C4",
+      "C3",
+      "C2"
+    ],
+    "forma": "aviador",
+    "material": "metal",
+    "publico": "unisex",
+    "medidas": "51-18-140",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_METALICO_p10.jpg"
+  },
+  {
+    "codigo": "8035",
+    "colores": [
+      "C1",
+      "C4",
+      "C2",
+      "C3"
+    ],
+    "forma": "rectangular",
+    "material": "metal y acetato",
+    "publico": "hombre",
+    "medidas": "52-18-140",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_METALICO_p11.jpg"
+  },
+  {
+    "codigo": "8036",
+    "colores": [
+      "C1",
+      "C4",
+      "C2",
+      "C3"
+    ],
+    "forma": "rectangular",
+    "material": "metal",
+    "publico": "hombre",
+    "medidas": "53-18-140",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_METALICO_p12.jpg"
+  },
+  {
+    "codigo": "8038",
+    "colores": [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "forma": "rectangular",
+    "material": "metal",
+    "publico": "unisex",
+    "medidas": "53-18-140",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_METALICO_p13.jpg"
+  },
+  {
+    "codigo": "8039",
+    "colores": [
+      "C3",
+      "C1",
+      "C2",
+      "C4"
+    ],
+    "forma": "rectangular",
+    "material": "metal",
+    "publico": "unisex",
+    "medidas": "53-18-140",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_METALICO_p14.jpg"
+  },
+  {
+    "codigo": "8040",
+    "colores": [
+      "C3",
+      "C1",
+      "C2"
+    ],
+    "forma": "rectangular",
+    "material": "metal",
+    "publico": "hombre",
+    "medidas": "52-16-140",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_METALICO_p15.jpg"
+  },
+  {
+    "codigo": "G01",
+    "colores": [
+      "azul",
+      "rosado",
+      "naranja",
+      "rojo",
+      "morado"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "54-16-135",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_METALICO_p16.jpg"
+  },
+  {
+    "codigo": "G02",
+    "colores": [
+      "morado",
+      "rojo",
+      "rosado",
+      "azul"
+    ],
+    "forma": "rectangular",
+    "material": "metal",
+    "publico": "mujer",
+    "medidas": "50-16-135",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_METALICO_p17.jpg"
+  },
+  {
+    "codigo": "G03",
+    "colores": [
+      "Vino",
+      "Morado",
+      "Rosa",
+      "Azul",
+      "Café"
+    ],
+    "forma": "rectangular",
+    "material": "metal",
+    "publico": "mujer",
+    "medidas": "52-17-135",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_METALICO_p18.jpg"
+  },
+  {
+    "codigo": "G04",
+    "colores": [
+      "morado",
+      "rojo",
+      "azul"
+    ],
+    "forma": "rectangular",
+    "material": "metal",
+    "publico": "unisex",
+    "medidas": "53-18-138",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_METALICO_p19.jpg"
+  },
+  {
+    "codigo": "G05",
+    "colores": [
+      "Vino",
+      "Azul",
+      "Morado"
+    ],
+    "forma": "rectangular",
+    "material": "metal",
+    "publico": "mujer",
+    "medidas": "50-18-138",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_METALICO_p20.jpg"
+  },
+  {
+    "codigo": "G08",
+    "colores": [
+      "azul marino",
+      "rosa",
+      "vino",
+      "negro",
+      "cafe"
+    ],
+    "forma": "rectangular",
+    "material": "metal y acetato",
+    "publico": "mujer",
+    "medidas": "50-17-136",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_METALICO_p21.jpg"
+  },
+  {
+    "codigo": "G10",
+    "colores": [
+      "plateado",
+      "rosado",
+      "rojo"
+    ],
+    "forma": "rectangular",
+    "material": "metal",
+    "publico": "unisex",
+    "medidas": "49-18-135",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_METALICO_p22.jpg"
+  },
+  {
+    "codigo": "G10 Doble Bisel",
+    "colores": [
+      "dorado",
+      "azul",
+      "negro"
+    ],
+    "forma": "rectangular",
+    "material": "metal",
+    "publico": "unisex",
+    "medidas": "49-18-135",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_METALICO_p23.jpg"
+  },
+  {
+    "codigo": "G10",
+    "colores": [
+      "Vino",
+      "Morado",
+      "Cafe",
+      "Gris"
+    ],
+    "forma": "rectangular",
+    "material": "metal",
+    "publico": "unisex",
+    "medidas": "49-18-135",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_METALICO_p24.jpg"
+  },
+  {
+    "codigo": "G15",
+    "colores": [
+      "negro",
+      "cafe",
+      "gris"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato y metal",
+    "publico": "hombre",
+    "medidas": "53-18-140",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_METALICO_p25.jpg"
+  },
+  {
+    "codigo": "G15 GOLD",
+    "colores": [
+      "Dorado"
+    ],
+    "forma": "cuadrado",
+    "material": "metal",
+    "publico": "hombre",
+    "medidas": "55-19-135",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_METALICO_p26.jpg"
+  },
+  {
+    "codigo": "5004",
+    "colores": [
+      "C4",
+      "C2",
+      "C3"
+    ],
+    "forma": "rectangular",
+    "material": "metal",
+    "publico": "hombre",
+    "medidas": "55-17-140",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_METALICO_p27.jpg"
+  },
+  {
+    "codigo": "GS25601",
+    "colores": [
+      "amarillo transparente",
+      "azul transparente",
+      "rojo brillante",
+      "transparente",
+      "blanco",
+      "rosa transparente"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "54-17-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_MUJER_CP_p1.jpg"
+  },
+  {
+    "codigo": "GS25602",
+    "colores": [
+      "negro",
+      "transparente",
+      "rosa",
+      "vino",
+      "carey"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "54-17-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_MUJER_CP_p2.jpg"
+  },
+  {
+    "codigo": "GS25603",
+    "colores": [
+      "rosado claro",
+      "morado claro",
+      "rosa fuerte",
+      "gris degradado",
+      "carey"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "53-17-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_MUJER_CP_p3.jpg"
+  },
+  {
+    "codigo": "GS25604",
+    "colores": [
+      "blanco",
+      "negro",
+      "rosado",
+      "transparente",
+      "carey"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "53-17-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_MUJER_CP_p4.jpg"
+  },
+  {
+    "codigo": "GS25605",
+    "colores": [
+      "celeste",
+      "rojo",
+      "blanco",
+      "rosado",
+      "carey",
+      "gris"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "52-17-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_MUJER_CP_p5.jpg"
+  },
+  {
+    "codigo": "GS25606",
+    "colores": [
+      "gris transparente",
+      "blanco",
+      "carey claro",
+      "rosa",
+      "negro",
+      "vinotinto"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "54-18-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_MUJER_CP_p6.jpg"
+  },
+  {
+    "codigo": "GS25607",
+    "colores": [
+      "morado",
+      "cafe",
+      "blanco",
+      "transparente",
+      "negro",
+      "rojo"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "53-19-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_MUJER_CP_p7.jpg"
+  },
+  {
+    "codigo": "GS25608",
+    "colores": [
+      "transparente",
+      "marron",
+      "blanco",
+      "vino",
+      "negro",
+      "rosa"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "54-17-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_MUJER_CP_p8.jpg"
+  },
+  {
+    "codigo": "GS25609",
+    "colores": [
+      "gris",
+      "rosa",
+      "champagne",
+      "rojo",
+      "blanco"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "55-18-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_MUJER_CP_p9.jpg"
+  },
+  {
+    "codigo": "GS256010",
+    "colores": [
+      "blanco",
+      "marron",
+      "rosado",
+      "morado",
+      "rojo",
+      "carey"
+    ],
+    "forma": "redondo",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "54-21-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_MUJER_CP_p10.jpg"
+  },
+  {
+    "codigo": "GS25611",
+    "colores": [
+      "rosa claro",
+      "negro",
+      "gris translúcido",
+      "fucsia",
+      "transparente",
+      "azul claro",
+      "carey",
+      "blanco"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "54-17-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_MUJER_CP_p11.jpg"
+  },
+  {
+    "codigo": "GS25612",
+    "colores": [
+      "rosa",
+      "transparente",
+      "celeste",
+      "negro",
+      "blanco",
+      "vinotinto",
+      "carey"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "52-18-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_MUJER_CP_p12.jpg"
+  },
+  {
+    "codigo": "GS25613",
+    "colores": [
+      "gris transparente",
+      "rosa transparente",
+      "blanco",
+      "carey claro",
+      "negro",
+      "vino"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "53-17-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_MUJER_CP_p13.jpg"
+  },
+  {
+    "codigo": "TR2104",
+    "colores": [
+      "transparente",
+      "degradado negro",
+      "negro",
+      "degradado rojo",
+      "rojo",
+      "degradado marrón",
+      "carey"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90",
+    "publico": "mujer",
+    "medidas": "54-18-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_MUJER_CP_p14.jpg"
+  },
+  {
+    "codigo": "TR2105",
+    "colores": [
+      "Rojo degradado",
+      "Transparente",
+      "Negro degradado",
+      "Rojo vino"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90",
+    "publico": "mujer",
+    "medidas": "55-17-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_MUJER_CP_p15.jpg"
+  },
+  {
+    "codigo": "TR2106",
+    "colores": [
+      "rojo",
+      "transparente",
+      "negro"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "54-17-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_MUJER_CP_p16.jpg"
+  },
+  {
+    "codigo": "G21011",
+    "colores": [
+      "morado",
+      "rosa",
+      "negro",
+      "marron",
+      "vinotinto"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "56-14-143",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_MUJER_CP_p17.jpg"
+  },
+  {
+    "codigo": "G21012",
+    "colores": [
+      "morado",
+      "negro",
+      "rojo",
+      "cafe",
+      "rosado"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "55 14-146",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_MUJER_CP_p18.jpg"
+  },
+  {
+    "codigo": "G21013",
+    "colores": [
+      "Negro",
+      "Morado",
+      "Azul"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "56-18-146",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_GATUSSO_MUJER_CP_p19.jpg"
+  },
+  {
+    "codigo": "85015",
+    "colores": [
+      "C1 Khaki/Gradient brown",
+      "C2 Gold coffee/Gradient brown",
+      "C3 Cameo brown purple/Red gradient gray",
+      "C4 Black/Gradient gray",
+      "C5 Ink gold/Gradient gray",
+      "C6 Light pink gold/Gradient brown"
+    ],
+    "forma": "cat-eye",
+    "material": "Metal",
+    "publico": "mujer",
+    "medidas": "54-18-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p1.jpg"
+  },
+  {
+    "codigo": "95951",
+    "colores": [
+      "C5 Negro/Gradient gray",
+      "C1 Beige/Gradient brown",
+      "C9 Pink/Red-gray",
+      "C8 Gray/Gradient gray",
+      "C6 Leopard/Gradient brown",
+      "C7 Cameo brown/Red-gray"
+    ],
+    "forma": "cat-eye",
+    "material": "Metal",
+    "publico": "mujer",
+    "medidas": "58-16-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p2.jpg"
+  },
+  {
+    "codigo": "81803",
+    "colores": [
+      "Gloss black/Gradient gray",
+      "Yellow amber/Gradient tea",
+      "Cameo brown purple gradient Pink/Gradient tea",
+      "Transparent gray/Gradient gray",
+      "Foggy gray purple gradient Pink/Red gradient Gray",
+      "Chestnut brown gradient Tea/Gradient tea"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90+Metal",
+    "publico": "mujer",
+    "medidas": "52-20-143",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p3.jpg"
+  },
+  {
+    "codigo": "81633",
+    "colores": [
+      "Gray leopard/Gradient brown",
+      "Gloss black/Gradient gray",
+      "Khaki/Gradient brown",
+      "Cameo brown/Red gradient gray",
+      "Gray/Gradient gray",
+      "Gray purple/Transparent pink/Red gradient gray",
+      "Transparent brown/Clear/Gradient gray"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90+CP",
+    "publico": "mujer",
+    "medidas": "51-18-144",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p4.jpg"
+  },
+  {
+    "codigo": "81036",
+    "colores": [
+      "C9 Black-Clear/Gradient gray",
+      "C2 Cameo brown-Transparent leopard/Gradient Brown",
+      "C4 Gloss black/Gradient gray",
+      "C6 Black-Leopard/Gradient Brown",
+      "C7 Transparent Gray-Transparent pink/Red gradient Gray",
+      "C8 Black-Champagne/Brown gradient gray"
+    ],
+    "forma": "cuadrado",
+    "material": "TR90+CP/PC",
+    "publico": "mujer",
+    "medidas": "54-18-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p5.jpg"
+  },
+  {
+    "codigo": "91565",
+    "colores": [
+      "C1 Gloss black/Gradient gray",
+      "C2 Gloss black/Champagne/Gradient gray",
+      "C3 Khaki/Champagne/Gradient brown",
+      "C7 Purple gray/Pink/Gradient gray",
+      "C5 Gloss black/Gray/Gradient gray",
+      "C6 Leopard/Gradient brown"
+    ],
+    "forma": "cuadrado",
+    "material": "TR90",
+    "publico": "mujer",
+    "medidas": "55-17-144",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p6.jpg"
+  },
+  {
+    "codigo": "91566",
+    "colores": [
+      "C1 Gloss black/Gradient gray",
+      "C2 Gloss black/Champagne/brown",
+      "C3 Khaki/Champagne/Gradient brown",
+      "C5 Gloss black/Transparent gray/Gradient gray",
+      "C6 Gray leopard/Gradient brown",
+      "C7 Gray purple/Transparent pink/Gradient gray"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90+CP",
+    "publico": "mujer",
+    "medidas": "55-17-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p7.jpg"
+  },
+  {
+    "codigo": "81637",
+    "colores": [
+      "C4 Cameo brown",
+      "C6 Gray purple/Transparent pink",
+      "C2 Gloss black",
+      "C3 Khaki",
+      "C1 Leopard",
+      "C5 Gray blue"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "52-20-144",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p8.jpg"
+  },
+  {
+    "codigo": "95913",
+    "colores": [
+      "C4 Gloss black/Gradient gray",
+      "C9 Brown/Gradient brown",
+      "C3 Blue/Gradient gray",
+      "C6 Matte black/Gradient gray",
+      "C13 Leopard/Gradient brown",
+      "C7 Black with clear/Gradient gray"
+    ],
+    "forma": "cuadrado",
+    "material": "TR90/PC",
+    "publico": "unisex",
+    "medidas": "50-20-143",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p9.jpg"
+  },
+  {
+    "codigo": "95309",
+    "colores": [
+      "C1 亮黑/渐变灰",
+      "C2 豹纹/渐变茶"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90/PC",
+    "publico": "mujer",
+    "medidas": "54-16-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p10.jpg"
+  },
+  {
+    "codigo": "95856",
+    "colores": [
+      "Gloss black/Gradient gray",
+      "Pink/Gradient brown",
+      "Gray with pink/Red-gray",
+      "Blue with Blue leopard/Gradient Gray",
+      "Green with Green leopard/Gradient Gray",
+      "Coffe with Transpa leopard/Red-gray"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90/PC+Metal",
+    "publico": "mujer",
+    "medidas": "54-15-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p11.jpg"
+  },
+  {
+    "codigo": "95828",
+    "colores": [
+      "C4 Gloss black/Gradient gray",
+      "C8 Gloss black-Gray/Gradient gray",
+      "C3 Gray with pink/Red-gray",
+      "C13 Leopard/Gradient brown",
+      "C9 Gloss black-Pink/Red-gray",
+      "C6 Coffe with Brown/Red gradient Gray"
+    ],
+    "forma": "cuadrado",
+    "material": "TR90+Metal",
+    "publico": "mujer",
+    "medidas": "50-18-143",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p12.jpg"
+  },
+  {
+    "codigo": "97753",
+    "colores": [
+      "C1 亮黑/全灰 Gloss black/Gray",
+      "C2 砂黑/全灰 Matte black/Gray",
+      "C3 透灰/全灰 Transparent gray/Gray",
+      "C4 透蓝/全灰 Transparent blue/Gray",
+      "C5 条茶纹/全茶 Striped tea/Brown",
+      "C6 亮黑/透白/全灰 Gloss black/Clear/Gray"
+    ],
+    "forma": "cuadrado",
+    "material": "TR90+CP",
+    "publico": "unisex",
+    "medidas": "55-20-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p13.jpg"
+  },
+  {
+    "codigo": "97749",
+    "colores": [
+      "Gloss black/Gray",
+      "Matt Black/Gray",
+      "Amber/Brown",
+      "Transparent gray/Gray",
+      "Black-Transparent/Gray",
+      "Milk Coffee/Gray"
+    ],
+    "forma": "cuadrado",
+    "material": "TR90+CP",
+    "publico": "unisex",
+    "medidas": "55-21-141",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p14.jpg"
+  },
+  {
+    "codigo": "85002",
+    "colores": [
+      "C1 Light gray/Gradient brown",
+      "C2 Coffee/Gradient brown",
+      "C3 Cameo brown/Red gradient Gray",
+      "C4 Black/Gradient gray",
+      "C5 Purple blue/Gradient gray",
+      "C6 Gold/Gradient gray"
+    ],
+    "forma": "cat-eye",
+    "material": "Metal",
+    "publico": "mujer",
+    "medidas": "54-18-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p15.jpg"
+  },
+  {
+    "codigo": "85013",
+    "colores": [
+      "C1 Gray/Gradient brown",
+      "C2 Coffee/Gradient brown",
+      "C3 Cameo brown/Red gradient Gray",
+      "C4 Black/Gradient gray",
+      "C5 Purple blue/Gradient gray",
+      "C6 Pink/Red gradient Gray"
+    ],
+    "forma": "cuadrado",
+    "material": "Metal",
+    "publico": "mujer",
+    "medidas": "55-18-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p16.jpg"
+  },
+  {
+    "codigo": "96035",
+    "colores": [
+      "C6 Blackening/Graying",
+      "C1 Khaki-Leopard/Graying",
+      "C2 Gray-Pink/Red Fading",
+      "C3 Tea Turning Brown/Gradient tea",
+      "C4 Gloss black/Graying",
+      "C5 Cameo brown/Leopard"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90+Metal",
+    "publico": "mujer",
+    "medidas": "53-18-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p17.jpg"
+  },
+  {
+    "codigo": "WQ8319",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6"
+    ],
+    "forma": "rectangular",
+    "material": "Metal",
+    "publico": "mujer",
+    "medidas": "54-19-143",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p18.jpg"
+  },
+  {
+    "codigo": "82328",
+    "colores": [
+      "C1 Black/Gold",
+      "C2 Black/Silver",
+      "C3 Cameo brown purple/Red pink",
+      "C4 Rose gold/Rose brown",
+      "C5 Gold/Transparent",
+      "C6 Wind fiber pink/Orange pink",
+      "C7 Gray purple/Gray pink",
+      "C8 Gold/Coral brown"
+    ],
+    "forma": "cuadrado",
+    "material": "TR90+Metal/CP",
+    "publico": "mujer",
+    "medidas": "5518-143",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p19.jpg"
+  },
+  {
+    "codigo": "82326",
+    "colores": [
+      "C1 亮黑/金 Gloss black/Gold",
+      "C2 灰紫 Gray purple",
+      "C3 豆沙紫 Cameo brown purple",
+      "C4 樱花粉 Cherry blossom pink",
+      "C5 玫金 Rose gold",
+      "C6 米白 off white",
+      "C7 金 Gold",
+      "C8 亮黑/银 Gloss black/Silver"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90+Metal/CP",
+    "publico": "mujer",
+    "medidas": "52-19-141",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p20.jpg"
+  },
+  {
+    "codigo": "82336",
+    "colores": [
+      "Gloss black",
+      "Chestnut brown gradient Tea",
+      "Lilac purple gradient Pink",
+      "Scarlet red gradient Pink",
+      "Yellow amber",
+      "Elegant gray gradient Pink",
+      "Maple leaf brown Rose brown",
+      "Cameo brown pink"
+    ],
+    "forma": "cuadrado",
+    "material": "TR90+Metal/CP",
+    "publico": "mujer",
+    "medidas": "55□18-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p21.jpg"
+  },
+  {
+    "codigo": "82333",
+    "colores": [
+      "C1 亮黑/金/防蓝光 Gloss black/Gold",
+      "C2 风纤粉/防蓝光 Wind fiber pink",
+      "C3 卡其/防蓝光 Khaki",
+      "C4 豆沙紫/防蓝光 Cameo brown purple",
+      "C5 丁香紫/防蓝光 Lilac purple",
+      "C6 玫金/玫瑰棕腿/防蓝光 Rose gold/Rose brown",
+      "C7 金/珊瑚棕腿/防蓝光 Gold/Coral brown",
+      "C8 亮黑/银/防蓝光 Gloss black/Silver"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90+Metal/CP",
+    "publico": "mujer",
+    "medidas": "5516-146",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p22.jpg"
+  },
+  {
+    "codigo": "82343",
+    "colores": [
+      "C1 Black",
+      "C2 Gray purple",
+      "C3 Cameo brown purple",
+      "C4 Light pink",
+      "C5 Gold/Amber",
+      "C6 Gold/Transparent",
+      "C7 Khaki",
+      "C8 Rose gold"
+    ],
+    "forma": "cat-eye",
+    "material": "Metal",
+    "publico": "mujer",
+    "medidas": "53-18-144",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p23.jpg"
+  },
+  {
+    "codigo": "82338",
+    "colores": [
+      "C1 Black",
+      "C2 Gold",
+      "C3 Rose gold",
+      "C4 Cameo brown purple",
+      "C5 Gray",
+      "C6 Light pink",
+      "C7 Gold/Amber",
+      "C8 Black/Silver"
+    ],
+    "forma": "cuadrado",
+    "material": "Metal",
+    "publico": "mujer",
+    "medidas": "55-18-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p24.jpg"
+  },
+  {
+    "codigo": "85065",
+    "colores": [
+      "C1 Cherry blossom pink",
+      "C2 Brown coffee",
+      "C3 Cameo brown purple",
+      "C4 Black",
+      "C5 Silver",
+      "C6 Gold/Rose brown",
+      "C7 Gold/Amber",
+      "C8 Rose gold/Wine red"
+    ],
+    "forma": "cat-eye",
+    "material": "Metal+CP",
+    "publico": "mujer",
+    "medidas": "54-16-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p25.jpg"
+  },
+  {
+    "codigo": "91703",
+    "colores": [
+      "Blue",
+      "Black/Gun gray",
+      "Gray",
+      "Black/Gold",
+      "Brown",
+      "Red"
+    ],
+    "forma": "rectangular",
+    "material": "Metal",
+    "publico": "hombre",
+    "medidas": "51-18-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p26.jpg"
+  },
+  {
+    "codigo": "92632",
+    "colores": [
+      "Black",
+      "Khaki",
+      "Light pink",
+      "Gray purple",
+      "Cameo brown purple",
+      "Lilac purple",
+      "Gold",
+      "Rose gold"
+    ],
+    "forma": "cuadrado",
+    "material": "Metal",
+    "publico": "mujer",
+    "medidas": "54 18-137",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p27.jpg"
+  },
+  {
+    "codigo": "BH9006",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6"
+    ],
+    "forma": "cuadrado",
+    "material": "Acetate",
+    "publico": "mujer",
+    "medidas": "53-19-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p28.jpg"
+  },
+  {
+    "codigo": "93526",
+    "colores": [
+      "C1 亮黑/防蓝光 Gloss black",
+      "C2 透白/防蓝光 Clear",
+      "C3 茶条纹/防蓝光 Brown stripe",
+      "C4 透灰/防蓝光 Transparent gray",
+      "C5 亮黑/透白/防蓝光 Gloss black/Clear",
+      "C7 砂黑/防蓝光 Matte black"
+    ],
+    "forma": "cuadrado",
+    "material": "TR90+Metal/CP",
+    "publico": "unisex",
+    "medidas": "52-18-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p29.jpg"
+  },
+  {
+    "codigo": "92662",
+    "colores": [
+      "C1 Gloss black",
+      "C2 Yellow amber",
+      "C3 Gloss black gradient Pink",
+      "C4 Lilac purple gradient Pink",
+      "C5 Khaki",
+      "C6 Transparent gray gradient Pink",
+      "C7 Scarlet red gradient Pink",
+      "C8 Chestnut brown gradient Tea"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90+CP",
+    "publico": "mujer",
+    "medidas": "52-18-140",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p30.jpg"
+  },
+  {
+    "codigo": "97709",
+    "colores": [
+      "C1 亮黑/透白/防蓝光 Gloss black/Clear",
+      "C2 茶条纹/防蓝光 Brown stripes",
+      "C3 蓝条纹/防蓝光 Blue stripe",
+      "C4 亮黑/防蓝光 Gloss black",
+      "C5 茶/防蓝光 Brown",
+      "C7 砂黑/防蓝光 Matte black"
+    ],
+    "forma": "aviador",
+    "material": "TR90+CP",
+    "publico": "unisex",
+    "medidas": "54-21-141",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p31.jpg"
+  },
+  {
+    "codigo": "92151",
+    "colores": [
+      "C1 亮黑/防蓝光 Gloss black",
+      "C6 透白/防蓝光 Clear",
+      "C7 上卡其下豹纹/防蓝光 Khaki-leopard",
+      "C8 上透灰下透粉/防蓝光 Gray-pink",
+      "C14 上粉下蓝/防蓝光 Pink-Blue",
+      "C13 上豆沙下透茶/防蓝光 Cameo brown/Champagne",
+      "C2 上亮黑半透白/防蓝光 Gloss black/Clear",
+      "C11 上蓝下粉/防蓝光 Blue-Pink"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90+Metal",
+    "publico": "mujer",
+    "medidas": "53-18-150",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p32.jpg"
+  },
+  {
+    "codigo": "81116",
+    "colores": [
+      "C4 Gloss black",
+      "C1 Transparent blue",
+      "C5 Gloss black/Clear",
+      "C3 Brown stripes",
+      "C6 Matte black",
+      "C2 Transparent gray"
+    ],
+    "forma": "aviador",
+    "material": "TR90+Metal",
+    "publico": "unisex",
+    "medidas": "54-20-140",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p33.jpg"
+  },
+  {
+    "codigo": "81506",
+    "colores": [
+      "C1 Gloss black",
+      "C2 Clear",
+      "C3 Transparent gray",
+      "C4 Gray purple/Transparent pink",
+      "C5 Cameo brown purple",
+      "C6 Cameo brown",
+      "C7 Pink",
+      "C8 Gray leopard"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90+Metal",
+    "publico": "mujer",
+    "medidas": "55-17-143",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p34.jpg"
+  },
+  {
+    "codigo": "81162",
+    "colores": [
+      "C1 Black",
+      "C2 Pink",
+      "C3 Cameo brown",
+      "C4 Khaki",
+      "C5 Gray",
+      "C6 Gold",
+      "C7 Leopard",
+      "C8 Rose gold"
+    ],
+    "forma": "cat-eye",
+    "material": "Metal",
+    "publico": "mujer",
+    "medidas": "55-18-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p35.jpg"
+  },
+  {
+    "codigo": "92656",
+    "colores": [
+      "C1 Gloss black",
+      "C2 Outside black Inside Clear",
+      "C3 Outside cameo brown Inside Clear",
+      "C4 Lilac purple gradient Pink",
+      "C5 Scarlet red gradient Pink",
+      "C6 Yellow amber",
+      "C7 Chestnut brown gradient Tea",
+      "C8 Transparent gray gradient Pink"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90+CP",
+    "publico": "mujer",
+    "medidas": "53-20-140",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p36.jpg"
+  },
+  {
+    "codigo": "81677",
+    "colores": [
+      "Pink",
+      "Black",
+      "Gray",
+      "Purple",
+      "Khaki",
+      "Cameo brown"
+    ],
+    "forma": "cat-eye",
+    "material": "Metal",
+    "publico": "mujer",
+    "medidas": "55-20-141",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p37.jpg"
+  },
+  {
+    "codigo": "81798",
+    "colores": [
+      "C1 Gloss black",
+      "C2 Yellow amber",
+      "C3 Raspberry red gradient Tea",
+      "C4 Lilac purple gradient Pink",
+      "C5 Gloss black gradient Pink",
+      "C6 Cameo brown purple gradient Pink",
+      "C7 Transparent brown",
+      "C8 Transparent gray",
+      "C9 Green leopard"
+    ],
+    "forma": "cuadrado",
+    "material": "TR90+Metal",
+    "publico": "mujer",
+    "medidas": "52-18-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p38.jpg"
+  },
+  {
+    "codigo": "81763",
+    "colores": [
+      "C1 亮黑/防蓝光 Gloss black",
+      "C2 湖绿色渐灰/防蓝光 Lake green gradient Gray",
+      "C3 黄琥珀/防蓝光 Yellow amber",
+      "C4 木莓红渐茶/防蓝光 Raspberry red gradient Tea",
+      "C5 豆沙粉/防蓝光 Cameo brown pink",
+      "C6 亮黑渐粉/防蓝光 Gloss black gradient Pink",
+      "C7 雅灰渐粉/防蓝光 Elegant gray gradient Pink",
+      "C8 绯霞红渐粉/防蓝光 Scarlet red gradient Pink"
+    ],
+    "forma": "cuadrado",
+    "material": "TR90+Metal",
+    "publico": "mujer",
+    "medidas": "53-18-143",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p39.jpg"
+  },
+  {
+    "codigo": "82070",
+    "colores": [
+      "C1 Gloss black",
+      "C4 Clear/Transparent leopard",
+      "C6 Gray-Pink",
+      "C7 Khaki",
+      "C9 Transparent purple-Transparent pink",
+      "C10 Transparent gray-Clear",
+      "C11 Deep transparent brown",
+      "C12 Pink gradient Gray"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90+CP",
+    "publico": "mujer",
+    "medidas": "57-19-148",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p40.jpg"
+  },
+  {
+    "codigo": "82127",
+    "colores": [
+      "C1 黒金 / Black gold",
+      "C2 黒銀 / Black silver",
+      "C3 豹紋 / Leopard",
+      "C4 豆沙 / Cameo brown",
+      "C5 粉 / Pink",
+      "C6 玫金 / Rose gold",
+      "C7 金 / Gold",
+      "C8 紫 / Purple"
+    ],
+    "forma": "cuadrado",
+    "material": "TR90+Metal",
+    "publico": "mujer",
+    "medidas": "54-19-147",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p41.jpg"
+  },
+  {
+    "codigo": "82146",
+    "colores": [
+      "C1 Gloss black",
+      "C2 Clear",
+      "C3 Grape purple / Transparent pink",
+      "C4 Pink",
+      "C5 Transparent brown / Champagne",
+      "C6 Transparent gray / Transparent pink",
+      "C7 Cameo brown / Leopard",
+      "C8 Gloss black / Clear"
+    ],
+    "forma": "cuadrado",
+    "material": "TR90+Metal",
+    "publico": "unisex",
+    "medidas": "55-20-141",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p42.jpg"
+  },
+  {
+    "codigo": "97730",
+    "colores": [
+      "C1 亮黑/防蓝光 Gloss black",
+      "C2 砂黑/防蓝光 Matte black",
+      "C3 透白/防蓝光 Clear",
+      "C4 亮黑/茶条纹/防蓝光 Gloss black/Brown stripe",
+      "C5 亮黑/透白/防蓝光 Gloss black/Clear",
+      "C6 透灰/防蓝光 Transparent gray"
+    ],
+    "forma": "aviador",
+    "material": "TR90+Metal",
+    "publico": "unisex",
+    "medidas": "55-17-140",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p43.jpg"
+  },
+  {
+    "codigo": "97748",
+    "colores": [
+      "C1 Scarlet red gradient Pink",
+      "C2 Brown coffee gradient Tea",
+      "C3 Misty purple gradient Pink",
+      "C4 Transparent gray gradient Clear",
+      "C5 Outside black Inside champagne",
+      "C6 Shell gray",
+      "C7 Misty blue",
+      "C8 Gloss black"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90+CP",
+    "publico": "mujer",
+    "medidas": "53-19-140",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p44.jpg"
+  },
+  {
+    "codigo": "82199",
+    "colores": [
+      "C1 Black",
+      "C2 Pink",
+      "C3 Khaki",
+      "C4 Gray",
+      "C5 Cameo brown",
+      "C6 Gold",
+      "C7 Purple gray",
+      "C8 Rose gold"
+    ],
+    "forma": "cuadrado",
+    "material": "Metal",
+    "publico": "mujer",
+    "medidas": "58-15-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p45.jpg"
+  },
+  {
+    "codigo": "82241",
+    "colores": [
+      "C1 亮黑 / Gloss black",
+      "C2 棕/透茶 / Brown/Champagne",
+      "C3 透灰/透粉 / Transparent gray/Transparent pink",
+      "C4 茶渐灰 / Brown gradient Gray",
+      "C5 透蓝/透茶 / Transparent blue/Champagne",
+      "C6 灰紫/透粉 / Gray Purple/Transparent pink",
+      "C7 透灰/透白 / Transparent gray/Clear",
+      "C8 橘粉/透白 / Orange powder/Clear"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90+CP",
+    "publico": "mujer",
+    "medidas": "53-16-138",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p46.jpg"
+  },
+  {
+    "codigo": "82248",
+    "colores": [
+      "Gloss black",
+      "Dark Gray / Light transparent gray",
+      "Transparent gray / Transparent pink",
+      "Cameo brown / Gray leopard",
+      "Gray Purple / Transparent pink",
+      "Champagne / Transparent pink",
+      "Clear",
+      "Orange Pink / Transparent blue"
+    ],
+    "forma": "cuadrado",
+    "material": "TR90+Metal",
+    "publico": "unisex",
+    "medidas": "53-17-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p47.jpg"
+  },
+  {
+    "codigo": "82252",
+    "colores": [
+      "C1 亮黑 / Gloss black",
+      "C2 砂黑 / Matte black",
+      "C3 茶灰 / Brown gray",
+      "C4 透白 / Clear",
+      "C5 透蓝 / Transparent blue",
+      "C6 透灰 / Transparent gray"
+    ],
+    "forma": "aviador",
+    "material": "TR90+Metal",
+    "publico": "unisex",
+    "medidas": "55-17-141",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p48.jpg"
+  },
+  {
+    "codigo": "91360",
+    "colores": [
+      "C1 Gold black",
+      "C2 Silver black",
+      "C3 Gold",
+      "C4 Brown",
+      "C5 Blue",
+      "C6 Gun gray"
+    ],
+    "forma": "cuadrado",
+    "material": "Metal",
+    "publico": "unisex",
+    "medidas": "53-18-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p49.jpg"
+  },
+  {
+    "codigo": "82186",
+    "colores": [
+      "C1 Gloss black",
+      "C2 Orange pink/Clear",
+      "C3 Gray purple/Transparent pink",
+      "C4 Transparent gray/Transparent pink",
+      "C5 Transparent brown/Champagne",
+      "C6 Ink blue/Champagne",
+      "C7 Purple colored glaze/Clear",
+      "C8 Cameo brown/Clear"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90+Metal",
+    "publico": "mujer",
+    "medidas": "53-17-141",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p50.jpg"
+  },
+  {
+    "codigo": "81590",
+    "colores": [
+      "C1 Gloss black",
+      "C2 Gloss black gradient Pink",
+      "C3 Transparent brown gradient Pink",
+      "C4 Raspberry red gradient Tea",
+      "C5 Yellow amber",
+      "C6 Lilac purple gradient Pink",
+      "C7 Transparent gray gradient Tea",
+      "C8 Cameo brown pink"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90+CP",
+    "publico": "mujer",
+    "medidas": "53-17-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p51.jpg"
+  },
+  {
+    "codigo": "81762",
+    "colores": [
+      "C1 亮黑/防蓝光 Gloss black",
+      "C2 黄琥珀/防蓝光 Yellow amber",
+      "C3 绯霞红渐粉/防蓝光 Scarlet red gradient Pink",
+      "C4 丁香紫渐粉/防蓝光 Lilac purple gradient Pink",
+      "C5 枫叶棕/防蓝光 Maple leaf brown",
+      "C6 透灰/防蓝光 Transparent gray",
+      "C7 亚麻棕渐粉/防蓝光 Flax brown gradient Pink",
+      "C8 象灰/防蓝光 Elephant gray"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90+Metal",
+    "publico": "mujer",
+    "medidas": "53-17-146",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_NOVIEMBRE🌸_p52.jpg"
+  },
+  {
+    "codigo": "82324",
+    "colores": [
+      "C1 Gloss black",
+      "C2 Scarlet red gradient Pink",
+      "C3 Maple leaf brown",
+      "C4 Transparent gray",
+      "C5 Cameo brown gradient Pink",
+      "C6 Lilac purple gradient Pink",
+      "C7 Gloss black gradient Pink",
+      "C8 Cherry blossom pink gradient gray"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90+Metal/CP",
+    "publico": "mujer",
+    "medidas": "54-18-139",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p1.jpg"
+  },
+  {
+    "codigo": "82345",
+    "colores": [
+      "C1 亮黑/防蓝光 Gloss black",
+      "C2 丁香紫渐粉/防蓝光 Lilac purple gradient Pink",
+      "C3 绯霞红渐粉/防蓝光 Scarlet red gradient Pink",
+      "C4 亮黑渐粉/防蓝光 Gloss black gradient Pink",
+      "C5 透灰渐透白/防蓝光 Transarent gray gradient Clear",
+      "C6 亮黑渐茶/防蓝光 Gloss black gradient Tea",
+      "C7 枫叶棕/防蓝光 Maple leaf brown",
+      "C8 深棕渐透茶/防蓝光 Dark brown gradient transparent Tea"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90+Metal",
+    "publico": "mujer",
+    "medidas": "53-18-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p2.jpg"
+  },
+  {
+    "codigo": "82342",
+    "colores": [
+      "C1 Gloss black",
+      "C2 Yellow amber",
+      "C3 Lake green gradient Gray",
+      "C4 Scarlet red gradient Pink",
+      "C5 Gloss black gradient Pink",
+      "C6 Transparent gray",
+      "C7 Dark brown gradient transparent Tea",
+      "C8 Lilac purple gradient Pink"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90+CP",
+    "publico": "mujer",
+    "medidas": "53-17-140",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p3.jpg"
+  },
+  {
+    "codigo": "85033",
+    "colores": [
+      "C1 Gray",
+      "C2 Coffee brown",
+      "C3 Cameo brown purple",
+      "C4 Black",
+      "C5 Lilac purple",
+      "C6 Gold",
+      "C7 Orange pink",
+      "C8 Cameo brown"
+    ],
+    "forma": "cat-eye",
+    "material": "Metal",
+    "publico": "mujer",
+    "medidas": "53-16-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p4.jpg"
+  },
+  {
+    "codigo": "85032",
+    "colores": [
+      "C1 Gray",
+      "C2 Coffee brown",
+      "C3 Cameo brown purple",
+      "C4 Black",
+      "C5 Lilac purple",
+      "C6 Gold",
+      "C7 Orange pink",
+      "C8 Cameo brown"
+    ],
+    "forma": "cat-eye",
+    "material": "Metal",
+    "publico": "mujer",
+    "medidas": "53-16-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p5.jpg"
+  },
+  {
+    "codigo": "85018",
+    "colores": [
+      "Gray purple",
+      "Purple lilac",
+      "Cameo brown purple",
+      "Black",
+      "Dark green gray",
+      "Off white",
+      "Cherry blossom pink",
+      "Cameo brown"
+    ],
+    "forma": "cat-eye",
+    "material": "Metal+CP",
+    "publico": "mujer",
+    "medidas": "55-17-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p6.jpg"
+  },
+  {
+    "codigo": "85018",
+    "colores": [
+      "C1 Gray purple",
+      "C2 Purple lilac",
+      "C3 Cameo brown purple",
+      "C4 Black",
+      "C5 Dark green gray",
+      "C6 Off white",
+      "C7 Cherry blossom pink",
+      "C8 Cameo brown"
+    ],
+    "forma": "cat-eye",
+    "material": "Metal+CP",
+    "publico": "mujer",
+    "medidas": "55-17-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p7.jpg"
+  },
+  {
+    "codigo": "82126",
+    "colores": [
+      "C1 Black gold",
+      "C3 Gold",
+      "C4 Purple",
+      "C5 Rose gold",
+      "C6 Pink",
+      "C7 Cameo brown",
+      "C8 Leopard",
+      "C9 Gray"
+    ],
+    "forma": "cat-eye",
+    "material": "Metal",
+    "publico": "mujer",
+    "medidas": "54-19-147",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p8.jpg"
+  },
+  {
+    "codigo": "81125",
+    "colores": [
+      "C1 Gloss black",
+      "C2 Cameo brown purple/Clear",
+      "C3 Gray leopard/Clear",
+      "C4 Gray purple/Transparent pink",
+      "C5 Transparent gray/Transparent pink",
+      "C6 Brown coffee/Champagne",
+      "C7 Brown gradient Clear",
+      "C8 Brown gradient Gray"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90+Metal",
+    "publico": "mujer",
+    "medidas": "52-20-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p9.jpg"
+  },
+  {
+    "codigo": "97774",
+    "colores": [
+      "C1 Gloss black",
+      "C2 Pink colored glaze",
+      "C3 Cherry pink gradient Gray",
+      "C4 Misty gray purple gradient Pink",
+      "C5 Scarlet red gradient Pink",
+      "C6 Caramel brown",
+      "C7 Tobacco ash",
+      "C8 Rose brown gradient Leopard"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90+Metal",
+    "publico": "mujer",
+    "medidas": "52-20-140",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p10.jpg"
+  },
+  {
+    "codigo": "81725",
+    "colores": [
+      "C1 亮黑/变灰",
+      "C2 绯霞红渐粉/变灰",
+      "C3 枫叶棕/玫瑰棕腿/变茶",
+      "C4 晨雾紫渐玫瑰粉/变灰",
+      "C5 象灰/珊瑚棕腿/变茶",
+      "C6 丁香紫渐粉/变灰",
+      "C7 灰粉/变灰",
+      "C8 灰豹纹/变茶"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90+CP",
+    "publico": "mujer",
+    "medidas": "50-20-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p11.jpg"
+  },
+  {
+    "codigo": "81567",
+    "colores": [
+      "C1 亮黑/防蓝光 Gloss black",
+      "C2 透棕/透茶/防蓝光 Transparent brown/Transparent tea",
+      "C3 灰紫/透粉/防蓝光 Gray Purple/Transparent pink",
+      "C4 透灰/防蓝光 Gray",
+      "C5 透灰/透粉/防蓝光 Transparent gray/Transparent pink",
+      "C6 透白/豆沙/防蓝光 Clear/Cameo brown",
+      "C7 灰绿/灰/防蓝光 Gray Green/Gray",
+      "C8 亮黑/透白/防蓝光 Glossy black/Clear"
+    ],
+    "forma": "cat-eye",
+    "material": "TR+Metal/CP",
+    "publico": "mujer",
+    "medidas": "53-16-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p12.jpg"
+  },
+  {
+    "codigo": "81712",
+    "colores": [
+      "C1 亮黑/变灰 Gloss black/Turn gray",
+      "C2 亮黑渐粉/变灰 Gloss black gradient Pink/Turn gray",
+      "C3 丁香紫渐粉/变灰 Lilac purple gradient Pink/Turn gray",
+      "C4 绯霞红渐粉/变灰 Scarlet red gradient Pink/Turn gray",
+      "C5 豆沙渐粉/变茶 Cameo brown gradient Pink/Turn tea",
+      "C6 烈火红渐紫/变灰 Fiery red gradient Purple/Turn gray",
+      "C7 湖绿色渐灰/变灰 Lake green gradient Gray/Turn gray",
+      "C8 黄琥珀/变茶 Yellow amber/Turn tea"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90+CP",
+    "publico": "mujer",
+    "medidas": "50-20-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p13.jpg"
+  },
+  {
+    "codigo": "81151",
+    "colores": [
+      "C1 Black",
+      "C2 Gold",
+      "C9 Rose gold",
+      "C4 Khaki",
+      "C10 Gray",
+      "C6 Cameo brown",
+      "C7 Leopard",
+      "C8 Pink"
+    ],
+    "forma": "cat-eye",
+    "material": "Metal",
+    "publico": "mujer",
+    "medidas": "54-20-141",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p14.jpg"
+  },
+  {
+    "codigo": "81617",
+    "colores": [
+      "Ice blue gray",
+      "Gloss black",
+      "Scarlet red gradient Pink",
+      "Sandy soil orange",
+      "Flax brown",
+      "Morpho purple gradient Beige",
+      "Misty gray purple",
+      "Crystal white"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90+Metal",
+    "publico": "mujer",
+    "medidas": "54-18-143",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p15.jpg"
+  },
+  {
+    "codigo": "82149",
+    "colores": [
+      "Black",
+      "Cameo brown",
+      "Gold",
+      "Rose gold",
+      "Pink",
+      "Coffee",
+      "Leopard",
+      "White"
+    ],
+    "forma": "cat-eye",
+    "material": "Metal",
+    "publico": "mujer",
+    "medidas": "56-19-141",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p16.jpg"
+  },
+  {
+    "codigo": "91336",
+    "colores": [
+      "Gold black",
+      "Silver black",
+      "Brown",
+      "Gun gray/Blue",
+      "Green",
+      "Red/Blue"
+    ],
+    "forma": "cuadrado",
+    "material": "Metal",
+    "publico": "unisex",
+    "medidas": "54-16-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p17.jpg"
+  },
+  {
+    "codigo": "81511",
+    "colores": [
+      "C1 Gold/Clear",
+      "C4 Gold/Transparent pink",
+      "C2 Rose gold/Deep pink",
+      "C6 Gold/Black",
+      "C5 Rose gold/Cameo brown",
+      "C3 Gold/Leopard"
+    ],
+    "forma": "rectangular",
+    "material": "metal",
+    "publico": "mujer",
+    "medidas": "54-18-143",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p18.jpg"
+  },
+  {
+    "codigo": "81523",
+    "colores": [
+      "Black",
+      "Pink",
+      "Cameo brown",
+      "Khaki",
+      "Gray",
+      "Rose gold",
+      "Gold",
+      "Leopard"
+    ],
+    "forma": "cat-eye",
+    "material": "Metal",
+    "publico": "mujer",
+    "medidas": "54-18-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p19.jpg"
+  },
+  {
+    "codigo": "81509",
+    "colores": [
+      "Black",
+      "Cameo brown",
+      "Gray",
+      "Gold",
+      "Rose gold",
+      "Light pink",
+      "Khaki",
+      "Rose pink"
+    ],
+    "forma": "cat-eye",
+    "material": "Metal",
+    "publico": "mujer",
+    "medidas": "53-17-143",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p20.jpg"
+  },
+  {
+    "codigo": "82205",
+    "colores": [
+      "C1 亮黑/防蓝光 Gloss black",
+      "C2 透灰/透粉/防蓝光 Transparent gray/Transparent pink",
+      "C3 灰紫/透粉/防蓝光 Gray purple/Transparent pink",
+      "C4 亮黑/透白/防蓝光 Gloss black/Clear",
+      "C5 豆沙紫/透白/防蓝光 Cameo brown purple/Claer",
+      "C6 豆沙/透白/防蓝光 Cameo brown/Clear",
+      "C7 粉/透白/防蓝光 Pink/Clear",
+      "C8 灰豹纹/透白/防蓝光 Gray leopard/Clear"
+    ],
+    "forma": "cuadrado",
+    "material": "TR90+CP",
+    "publico": "mujer",
+    "medidas": "52-16-147",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p21.jpg"
+  },
+  {
+    "codigo": "82152",
+    "colores": [
+      "Black/Sliver",
+      "Pink",
+      "Gold",
+      "Rose gold",
+      "Cameo brown purple",
+      "Gray",
+      "Brown",
+      "Khaki"
+    ],
+    "forma": "cat-eye",
+    "material": "Metal",
+    "publico": "mujer",
+    "medidas": "58-18-143",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p22.jpg"
+  },
+  {
+    "codigo": "82276",
+    "colores": [
+      "C1 Gloss black",
+      "C2 Crystal white",
+      "C3 Magic purple/Champagne",
+      "C4 Transparent gray/Transparent pink",
+      "C5 Brown",
+      "C6 Transparent gray",
+      "C7 Scarlet cloud/Transparent pink",
+      "C8 Pink gradient Gray"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90+Metal",
+    "publico": "mujer",
+    "medidas": "54-17-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p23.jpg"
+  },
+  {
+    "codigo": "97828",
+    "colores": [
+      "C1 Gloss black",
+      "C2 Gloss black gradient Pink",
+      "C3 Scarlet red gradient Pink",
+      "C4 Lilac purple gradient Pink",
+      "C5 Transparent brown gradient Tea",
+      "C6 Blue gray",
+      "C7 Hibiscus pink",
+      "C8 Yellow amber"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90+Metal",
+    "publico": "mujer",
+    "medidas": "52-18-140",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p24.jpg"
+  },
+  {
+    "codigo": "82299",
+    "colores": [
+      "C1 Gloss black",
+      "C2 Scarlet red gradient Pink",
+      "C3 Lilac purple gradient Pink",
+      "C4 Gray pink / Rose brown",
+      "C5 Crystal white",
+      "C6 Transparent brown gradient White",
+      "C7 Transparent blue gradient Gray",
+      "C8 Light orange gradient White"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90+Metal",
+    "publico": "mujer",
+    "medidas": "52-16-139",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p25.jpg"
+  },
+  {
+    "codigo": "91392",
+    "colores": [
+      "C1 Gold/Black",
+      "C2 Gold/Purple",
+      "C3 Gold/Pink",
+      "C4 Gold/White",
+      "C5 Gold/Beige",
+      "C6 Rose gold/Red"
+    ],
+    "forma": "cat-eye",
+    "material": "Metal",
+    "publico": "mujer",
+    "medidas": "53-14-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p26.jpg"
+  },
+  {
+    "codigo": "81717",
+    "colores": [
+      "C1 Gloss black / Turn gray",
+      "C2 Yellow amber / Turn tea",
+      "C3 Outside black Inside clear / Turn gray",
+      "C4 Scarlet red gradient pink / Turn gray",
+      "C5 Lilac purple gradient Pink / Turn gray",
+      "C6 Cameo brown purple / Turn tea",
+      "C7 Chestnut brown / Turn tea",
+      "C8 Gloss black gradient gray / Turn gray"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90+CP",
+    "publico": "mujer",
+    "medidas": "52-20-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p27.jpg"
+  },
+  {
+    "codigo": "82123",
+    "colores": [
+      "C1 Black/Gold",
+      "C2 Black/Silver",
+      "C3 Leopard",
+      "C4 Cameo brown",
+      "C5 Pink",
+      "C6 Rose gold",
+      "C7 Gold",
+      "C8 Light purple"
+    ],
+    "forma": "cat-eye",
+    "material": "Metal",
+    "publico": "mujer",
+    "medidas": "53-19-147",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p28.jpg"
+  },
+  {
+    "codigo": "82172",
+    "colores": [
+      "C1 Gloss black",
+      "C2 Cameo brown purple/Clear",
+      "C3 Gloss black/Clear",
+      "C4 Purple/Clear",
+      "C5 Green leopard/Champagne",
+      "C6 Gray purple/Transparent pink",
+      "C7 Khaki/Clear",
+      "C8 Pink/Clear"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90+CP",
+    "publico": "mujer",
+    "medidas": "48-24-144",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p29.jpg"
+  },
+  {
+    "codigo": "91321",
+    "colores": [
+      "C1 Blue gray",
+      "C2 Cameo brown",
+      "C3 Gold",
+      "C4 Rose gold",
+      "C5 Black",
+      "C6 Khaki",
+      "C7 Pink",
+      "C8 White"
+    ],
+    "forma": "cat-eye",
+    "material": "Metal",
+    "publico": "mujer",
+    "medidas": "55-17-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p30.jpg"
+  },
+  {
+    "codigo": "81718",
+    "colores": [
+      "C1 亮黑/变灰 Gloss black/Turn gray",
+      "C2 亮黑渐粉/变灰 Gloss black gradient Pink/Turn gray",
+      "C3 丁香紫渐粉/变灰 Lilac purple gradient Pink /Turn gray",
+      "C4 绯霞红渐粉/变灰 Scarlet red gradient Pink/Turn gray",
+      "C5 豆沙渐茶/变茶 Cameo brown gradient Tea/Turn tea",
+      "C6 烈火红渐紫/变灰 Fiery red gradient Purple /Turn gray",
+      "C7 湖绿渐灰/变灰 Lake green gradient Gray/Turn gray",
+      "C8 黄琥珀/变茶 Yellow amber/Turn tea"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90+CP",
+    "publico": "mujer",
+    "medidas": "50□20-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p31.jpg"
+  },
+  {
+    "codigo": "81716",
+    "colores": [
+      "C1 亮黑/变灰",
+      "C2 透灰/变灰",
+      "C3 黄琥珀/变茶",
+      "C4 亮黑渐茶/变灰",
+      "C5 春奎粉/玫瑰棕腿/变茶",
+      "C6 丁香紫渐粉/变灰",
+      "C7 绯霞红渐粉/变灰",
+      "C8 透棕/珊瑚棕腿/变茶"
+    ],
+    "forma": "cuadrado",
+    "material": "TR90+CP",
+    "publico": "unisex",
+    "medidas": "52-20-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p32.jpg"
+  },
+  {
+    "codigo": "81736",
+    "colores": [
+      "C1 Gloss black",
+      "C2 Deep brown gradient Tea",
+      "C3 Morning mist purple gradient Pink",
+      "C4 Scarlet red gradient Pink",
+      "C5 Cameo brown gradient Pink",
+      "C6 Cherry blossom pink gradient Gray",
+      "C7 Tobacco ash gradient White",
+      "C8 Gloss black gradient tea"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90+CP",
+    "publico": "mujer",
+    "medidas": "52-20-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p33.jpg"
+  },
+  {
+    "codigo": "82290",
+    "colores": [
+      "C1 Gloss black",
+      "C2 Transparent gray",
+      "C3 Yellow green",
+      "C4 Pink gradient Gray",
+      "C5 Crystal white",
+      "C6 Chestnut brown",
+      "C7 Scarlet cloud/Transparent pink",
+      "C8 Champagne"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90+Metal",
+    "publico": "mujer",
+    "medidas": "50-20-140",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p34.jpg"
+  },
+  {
+    "codigo": "97818",
+    "colores": [
+      "C1 亮黑/防蓝光 Gloss black",
+      "C2 绯霞红渐粉/防蓝光 Scarlet red gradient Pink",
+      "C3 烟灰渐白/防蓝光 Ash gray gradient White",
+      "C4 豆沙渐粉/防蓝光 Cameo brown gradient Pink",
+      "C5 紫晶色渐粉/防蓝光 Amethyst purple gradient Pink",
+      "C6 黄琥珀/防蓝光 Yellow amber",
+      "C7 枫叶棕渐茶/防蓝光 Maple leaf brown gradient Tea",
+      "C8 樱花粉渐灰/防蓝光 Cherry blossom pink gradient Gray"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90+CP",
+    "publico": "mujer",
+    "medidas": "49-18-140",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p35.jpg"
+  },
+  {
+    "codigo": "81613",
+    "colores": [
+      "C1 Brown",
+      "C2 Gray Green",
+      "C3 Gloss black",
+      "C5 Clear",
+      "C6 Gray Purple / Transparent pink",
+      "C7 Brown Gray",
+      "C8 Transparent gray / Clear",
+      "C9 Transparent gray / Transparent pink"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90",
+    "publico": "mujer",
+    "medidas": "52-18-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p36.jpg"
+  },
+  {
+    "codigo": "91778",
+    "colores": [
+      "Black",
+      "Black/Gold",
+      "Black/Silver",
+      "Tibet blue",
+      "Gloss gray",
+      "Brown"
+    ],
+    "forma": "rectangular",
+    "material": "Metal",
+    "publico": "unisex",
+    "medidas": "53-18-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p37.jpg"
+  },
+  {
+    "codigo": "2387",
+    "colores": [
+      "negro",
+      "vino",
+      "transparente",
+      "gris"
+    ],
+    "forma": "redondo",
+    "material": "metal y acetato",
+    "publico": "unisex",
+    "medidas": "52-16-143",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p38.jpg"
+  },
+  {
+    "codigo": "TR1206",
+    "colores": [
+      "negro",
+      "transparente",
+      "gris",
+      "cafe"
+    ],
+    "forma": "cuadrado",
+    "material": "TR90",
+    "publico": "unisex",
+    "medidas": "58-17-147",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p39.jpg"
+  },
+  {
+    "codigo": "9506A",
+    "colores": [
+      "negro",
+      "azul degradado",
+      "amarillo",
+      "rosa degradado",
+      "cafe degradado"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "52-19-138",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p40.jpg"
+  },
+  {
+    "codigo": "9507A",
+    "colores": [
+      "Negro",
+      "Multicolor"
+    ],
+    "forma": "cuadrado",
+    "material": "Plástico",
+    "publico": "unisex",
+    "medidas": "52-18-138",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p41.jpg"
+  },
+  {
+    "codigo": "2375",
+    "colores": [
+      "negro"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato y metal",
+    "publico": "unisex",
+    "medidas": "55-17-146",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p42.jpg"
+  },
+  {
+    "codigo": "3312A",
+    "colores": [
+      "gris",
+      "negro",
+      "azul",
+      "cafe",
+      "amarillo"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "58-20-150",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p43.jpg"
+  },
+  {
+    "codigo": "3306TC",
+    "colores": [
+      "黑框",
+      "渐黑框",
+      "透明框",
+      "渐茶框"
+    ],
+    "forma": "aviador",
+    "material": "plástico",
+    "publico": "unisex",
+    "medidas": "52-17-141",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p44.jpg"
+  },
+  {
+    "codigo": "2380",
+    "colores": [
+      "negro",
+      "gris",
+      "azul",
+      "marron",
+      "amarillo"
+    ],
+    "forma": "aviador",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "57-16-140",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p45.jpg"
+  },
+  {
+    "codigo": "2381",
+    "colores": [
+      "negro",
+      "gris",
+      "azul",
+      "cafe",
+      "amarillo"
+    ],
+    "forma": "aviador",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "54-18-140",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p46.jpg"
+  },
+  {
+    "codigo": "BJ6538",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6"
+    ],
+    "forma": "redondo",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "50-19-143",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p47.jpg"
+  },
+  {
+    "codigo": "BP9604",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6"
+    ],
+    "forma": "cuadrado",
+    "material": "Acetate",
+    "publico": "unisex",
+    "medidas": "61-18-150",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p48.jpg"
+  },
+  {
+    "codigo": "ZR6039",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6"
+    ],
+    "forma": "redondo",
+    "material": "metal",
+    "publico": "unisex",
+    "medidas": "52-20-143",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p49.jpg"
+  },
+  {
+    "codigo": "ZR6525",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90",
+    "publico": "mujer",
+    "medidas": "54-17-143",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p50.jpg"
+  },
+  {
+    "codigo": "ZR6523",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90",
+    "publico": "mujer",
+    "medidas": "55-17-143",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p51.jpg"
+  },
+  {
+    "codigo": "ZR6526",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90",
+    "publico": "mujer",
+    "medidas": "54-17-143",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p52.jpg"
+  },
+  {
+    "codigo": "ZR6521",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90",
+    "publico": "mujer",
+    "medidas": "54-18-143",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p53.jpg"
+  },
+  {
+    "codigo": "ZR6524",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90",
+    "publico": "mujer",
+    "medidas": "54-17-143",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p54.jpg"
+  },
+  {
+    "codigo": "ZR6025",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7"
+    ],
+    "forma": "rectangular",
+    "material": "Metal",
+    "publico": "mujer",
+    "medidas": "52-17-143",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p55.jpg"
+  },
+  {
+    "codigo": "ZR6015",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6"
+    ],
+    "forma": "cat-eye",
+    "material": "metal",
+    "publico": "mujer",
+    "medidas": "53-17-143",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p56.jpg"
+  },
+  {
+    "codigo": "CG5520",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8"
+    ],
+    "forma": "redondo",
+    "material": "nylon",
+    "publico": "mujer",
+    "medidas": "54-17-143",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p57.jpg"
+  },
+  {
+    "codigo": "CG5515",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8"
+    ],
+    "forma": "cuadrado",
+    "material": "nylon",
+    "publico": "mujer",
+    "medidas": "53-18-143",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p58.jpg"
+  },
+  {
+    "codigo": "CG5512",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8"
+    ],
+    "forma": "cuadrado",
+    "material": "nylon",
+    "publico": "mujer",
+    "medidas": "53-17-143",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p59.jpg"
+  },
+  {
+    "codigo": "CG5523",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8"
+    ],
+    "forma": "cuadrado",
+    "material": "nylon",
+    "publico": "mujer",
+    "medidas": "52-18-143",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p60.jpg"
+  },
+  {
+    "codigo": "CG5510",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8"
+    ],
+    "forma": "cat-eye",
+    "material": "nylon",
+    "publico": "mujer",
+    "medidas": "53-18-143",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p61.jpg"
+  },
+  {
+    "codigo": "CG5519",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8"
+    ],
+    "forma": "cat-eye",
+    "material": "nylon",
+    "publico": "mujer",
+    "medidas": "53-17-143",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p62.jpg"
+  },
+  {
+    "codigo": "CG5522",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8"
+    ],
+    "forma": "cat-eye",
+    "material": "nylon",
+    "publico": "mujer",
+    "medidas": "51-18-143",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p63.jpg"
+  },
+  {
+    "codigo": "81656",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6"
+    ],
+    "forma": "cat-eye",
+    "material": "Metal",
+    "publico": "nino",
+    "medidas": "50-16-138",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p64.jpg"
+  },
+  {
+    "codigo": "85002",
+    "colores": [
+      "C1 Light gray/Gradient brown",
+      "C2 Coffee/Gradient brown",
+      "C3 Cameo brown/Red gradient Gray",
+      "C4 Black/Gradient gray",
+      "C5 Purple blue/Gradient gray",
+      "C6 Gold/Gradient gray"
+    ],
+    "forma": "cat-eye",
+    "material": "Metal",
+    "publico": "mujer",
+    "medidas": "54-18-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p65.jpg"
+  },
+  {
+    "codigo": "95802",
+    "colores": [
+      "C5 Black/Gradient gray",
+      "C6 Yellow/Gradient brown",
+      "C8 Brown/Red-gray",
+      "C2 Pink/Red-gray",
+      "C7 Cameo brown/Red-gray",
+      "C9 Leopard/Red-gray"
+    ],
+    "forma": "cat-eye",
+    "material": "Metal",
+    "publico": "mujer",
+    "medidas": "57-16-140",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p66.jpg"
+  },
+  {
+    "codigo": "91755",
+    "colores": [
+      "Black/Gray",
+      "Gloss black/Gold/Gray",
+      "Black/Silver/Gray",
+      "Navy blue/Gray",
+      "Brown/Tea",
+      "Gun gray/Gray"
+    ],
+    "forma": "cuadrado",
+    "material": "TR90+Metal",
+    "publico": "hombre",
+    "medidas": "53-16-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p67.jpg"
+  },
+  {
+    "codigo": "81011",
+    "colores": [
+      "C4",
+      "C9",
+      "C3",
+      "C10",
+      "C6",
+      "C5"
+    ],
+    "forma": "cuadrado",
+    "material": "TR90+Metal",
+    "publico": "unisex",
+    "medidas": "55-18-140",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p68.jpg"
+  },
+  {
+    "codigo": "91566",
+    "colores": [
+      "Gloss black/Gradient gray",
+      "Gloss black/Champagne/Gradient brown",
+      "Khaki/Champagne/Gradient brown",
+      "Gloss black/Transparent gray/Gradient gray",
+      "Gray leopard/Gradient brown",
+      "Gray purple/Transparent pink/Gradient gray"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90+CP",
+    "publico": "mujer",
+    "medidas": "55-17-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p69.jpg"
+  },
+  {
+    "codigo": "81037",
+    "colores": [
+      "C1 Black-Gray/Gradient gray",
+      "C2 Black-Amber/Gradient gray",
+      "C4 Gloss black",
+      "C5 Cameo brown purple-purple/Red gradient gray",
+      "C6 Khaki-Brown/Gradient Brown",
+      "C9 Grape purple/Transparent pink/Red Gradient gray"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90+CP/PC",
+    "publico": "mujer",
+    "medidas": "54-17-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p70.jpg"
+  },
+  {
+    "codigo": "82289",
+    "colores": [
+      "Gloss black/Gradient gray",
+      "Yellow amber/Gradient brown",
+      "Cameo brown gradient Champagne/Gradient brown",
+      "Gloss black gradient Transparent gray/Gradient gray",
+      "Scarlet cloud/Transparent pink/Gray gradient Pink",
+      "Chestnut brown/Gradient brown"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90+Metal",
+    "publico": "mujer",
+    "medidas": "53-16-143",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p71.jpg"
+  },
+  {
+    "codigo": "81630",
+    "colores": [
+      "C1 灰豹纹/渐变茶 Gray leopard/Gradient brown",
+      "C2 亮黑/渐变灰 Gloss black/Gradient gray",
+      "C3 透灰/透粉/红渐灰 Transparent gray/Transparent pink/Red gradient gray",
+      "C4 深灰/浅透灰/渐变灰 Deep gray/Light transparent gray/Gradient gray",
+      "C5 豆沙/红渐灰 Cameo brown/Red gradient gray",
+      "C6 灰/渐变茶 Gray/Gradient brown",
+      "C7 栗棕/渐变茶 Chestnut brown/Gradient brown"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90+CP",
+    "publico": "mujer",
+    "medidas": "51-19-144",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p72.jpg"
+  },
+  {
+    "codigo": "81608",
+    "colores": [
+      "C1 Gloss black/Gradient gray",
+      "C2 Transparent gray/Transparent pink/Red Gradient Gray",
+      "C3 Transparent brown/Champagne/Gradient brown",
+      "C4 Cameo brown/Red Gradient Gray",
+      "C5 Gloss black/Clear/Gradient gray",
+      "C6 Gray leopard/Clear/Gradient brown"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90+CP",
+    "publico": "mujer",
+    "medidas": "52-18-140",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p73.jpg"
+  },
+  {
+    "codigo": "95913",
+    "colores": [
+      "C4 Gloss black / Gradient gray",
+      "C9 Brown / Gradient brown",
+      "C3 Blue / Gradient gray",
+      "C6 Matte black / Gradient gray",
+      "C13 Leopard / Gradient brown",
+      "C7 Black with clear / Gradient gray"
+    ],
+    "forma": "cuadrado",
+    "material": "TR90/PC",
+    "publico": "unisex",
+    "medidas": "50-20-143",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p74.jpg"
+  },
+  {
+    "codigo": "95337",
+    "colores": [
+      "C1 亮黑/渐变灰 Gloss black/Gradient gray",
+      "C4 粉/渐变茶 Pink/Gradient brown",
+      "C5 上灰下粉/红渐灰 Gray with pink/Red-gray",
+      "C3 酒红/红渐灰 Red/Red-gray",
+      "C2 上茶下透茶/渐变茶 Brown/Gradient brown",
+      "C6 透明豹纹/渐变茶 Leopard/Gradient brown"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90/PC+Metal",
+    "publico": "mujer",
+    "medidas": "54-17-141",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p75.jpg"
+  },
+  {
+    "codigo": "95657",
+    "colores": [
+      "C4 Gloss black/Gradient gray",
+      "C5 Gray with pink/Red-gray",
+      "C7 Red/Red-gray",
+      "C1 Leopard/Gradient brown",
+      "C3 Pink/Gradient brown",
+      "C2 Clear/Gradient gray"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90/PC+Metal",
+    "publico": "mujer",
+    "medidas": "51-18-143",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p76.jpg"
+  },
+  {
+    "codigo": "95658",
+    "colores": [
+      "C1 亮黑/渐变灰 Gloss black/Gradient gray",
+      "C7 枣红/红渐灰 Red/Red-gray",
+      "C5 上灰下粉/红渐灰 Gray with pink/Red-gray",
+      "C3 豹纹/渐变茶 Amber/Gradient brown",
+      "C6 粉/渐变茶 Pink/Gradient brown",
+      "C8 茶/渐变茶 Clear/Gradient brown"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90/PC+Metal",
+    "publico": "mujer",
+    "medidas": "55-17-143",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p77.jpg"
+  },
+  {
+    "codigo": "95656",
+    "colores": [
+      "C4",
+      "C9",
+      "C2",
+      "C1",
+      "C13",
+      "C5"
+    ],
+    "forma": "cat-eye",
+    "material": "TR90/PC+Metal",
+    "publico": "mujer",
+    "medidas": "56-17-141",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_OCTUBRE🌸_p78.jpg"
+  },
+  {
+    "codigo": "SP2701",
+    "colores": [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "hombre",
+    "medidas": "57-18-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p1.jpg"
+  },
+  {
+    "codigo": "SP2702",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "hombre",
+    "medidas": "61-18-125",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p2.jpg"
+  },
+  {
+    "codigo": "SP2703",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "hombre",
+    "medidas": "62-18-126",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p3.jpg"
+  },
+  {
+    "codigo": "SP2704",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "55-16-133",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p4.jpg"
+  },
+  {
+    "codigo": "SP2705",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "55-21-144",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p5.jpg"
+  },
+  {
+    "codigo": "SP2706",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "redondo",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "48-25-143",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p6.jpg"
+  },
+  {
+    "codigo": "SP2707",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "ovalado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "53-20-144",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p7.jpg"
+  },
+  {
+    "codigo": "SP2708",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "54-19-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p8.jpg"
+  },
+  {
+    "codigo": "SP2709",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "53-17-147",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p9.jpg"
+  },
+  {
+    "codigo": "SP2710",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "50-22-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p10.jpg"
+  },
+  {
+    "codigo": "SP2711",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "54-19-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p11.jpg"
+  },
+  {
+    "codigo": "SP2712",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "54-20-143",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p12.jpg"
+  },
+  {
+    "codigo": "SP2713",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "55-18-143",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p13.jpg"
+  },
+  {
+    "codigo": "SP2714",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "55-20-135",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p14.jpg"
+  },
+  {
+    "codigo": "SPB001",
+    "colores": [
+      "C1",
+      "C2",
+      "C4",
+      "C5"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "55-19-141",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p15.jpg"
+  },
+  {
+    "codigo": "SPB002",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "hombre",
+    "medidas": "56-18-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p16.jpg"
+  },
+  {
+    "codigo": "SPB006",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "54-18-148",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p17.jpg"
+  },
+  {
+    "codigo": "SPB007",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "54-20-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p18.jpg"
+  },
+  {
+    "codigo": "SPC001",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "55-18-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p19.jpg"
+  },
+  {
+    "codigo": "SPC002",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "54-17-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p20.jpg"
+  },
+  {
+    "codigo": "SPC003",
+    "colores": [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "52-19-146",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p21.jpg"
+  },
+  {
+    "codigo": "SPE003",
+    "colores": [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "forma": "rectangular",
+    "material": "combinado",
+    "publico": "unisex",
+    "medidas": "51-20-146",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p22.jpg"
+  },
+  {
+    "codigo": "SPE038",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "55-18-148",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p23.jpg"
+  },
+  {
+    "codigo": "SPE040",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "48-23-153",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p24.jpg"
+  },
+  {
+    "codigo": "SPE041",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "redondo",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "50-22-152",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p25.jpg"
+  },
+  {
+    "codigo": "SPF014",
+    "colores": [
+      "C1",
+      "C3",
+      "C5"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "53-21 146",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p26.jpg"
+  },
+  {
+    "codigo": "SPF016",
+    "colores": [
+      "C1",
+      "C2",
+      "C5"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "54-20 148",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p27.jpg"
+  },
+  {
+    "codigo": "SPF017",
+    "colores": [
+      "C1",
+      "C2",
+      "C4"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "53-20 145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p28.jpg"
+  },
+  {
+    "codigo": "SPF018",
+    "colores": [
+      "C1",
+      "C2",
+      "C5"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "54-17 145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p29.jpg"
+  },
+  {
+    "codigo": "SPF019",
+    "colores": [
+      "C1",
+      "C2",
+      "C4"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "53-17 148",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p30.jpg"
+  },
+  {
+    "codigo": "SPF020",
+    "colores": [
+      "C1",
+      "C2",
+      "C4"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "52-21 148",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p31.jpg"
+  },
+  {
+    "codigo": "SPF021",
+    "colores": [
+      "C1",
+      "C3",
+      "C5"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "54-20 148",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p32.jpg"
+  },
+  {
+    "codigo": "SPF022",
+    "colores": [
+      "C1",
+      "C2",
+      "C4"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "54-20 146",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p33.jpg"
+  },
+  {
+    "codigo": "SPF023",
+    "colores": [
+      "C1",
+      "C4"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "54-20 146",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p34.jpg"
+  },
+  {
+    "codigo": "SP23022",
+    "colores": [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "57-17-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p35.jpg"
+  },
+  {
+    "codigo": "SP23032",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "59-16-138",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p36.jpg"
+  },
+  {
+    "codigo": "SP24001",
+    "colores": [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "52-19-145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p37.jpg"
+  },
+  {
+    "codigo": "SP24002",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "50-22-140",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p38.jpg"
+  },
+  {
+    "codigo": "SP24003",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "redondo",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "48-23-135",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p39.jpg"
+  },
+  {
+    "codigo": "SP24004",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "52-16-141",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p40.jpg"
+  },
+  {
+    "codigo": "SP24006",
+    "colores": [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "52-19-148",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p41.jpg"
+  },
+  {
+    "codigo": "SP24007",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "144-0-148",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p42.jpg"
+  },
+  {
+    "codigo": "SP24010",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "52-21-146",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p43.jpg"
+  },
+  {
+    "codigo": "SP24011",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "55-22-144",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p44.jpg"
+  },
+  {
+    "codigo": "SP24012",
+    "colores": [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "55-16-142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p45.jpg"
+  },
+  {
+    "codigo": "SPE037",
+    "colores": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "forma": "redondo",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "56-15 143",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p46.jpg"
+  },
+  {
+    "codigo": "SPE036",
+    "colores": [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "50-20-147",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p47.jpg"
+  },
+  {
+    "codigo": "SPE035",
+    "colores": [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "forma": "redondo",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "45-15 143",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p48.jpg"
+  },
+  {
+    "codigo": "SPE034",
+    "colores": [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "48-15 143",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p49.jpg"
+  },
+  {
+    "codigo": "SPE033",
+    "colores": [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "forma": "redondo",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "47-17 154",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p50.jpg"
+  },
+  {
+    "codigo": "SPE032",
+    "colores": [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "51-13 142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p51.jpg"
+  },
+  {
+    "codigo": "SPE029",
+    "colores": [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "50-22 151",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p52.jpg"
+  },
+  {
+    "codigo": "SPE028",
+    "colores": [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "50-15 142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p53.jpg"
+  },
+  {
+    "codigo": "SPE027",
+    "colores": [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "54-20 145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p54.jpg"
+  },
+  {
+    "codigo": "SPE026",
+    "colores": [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "54-18 148",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p55.jpg"
+  },
+  {
+    "codigo": "SPE025",
+    "colores": [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "forma": "redondo",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "51-20 148",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p56.jpg"
+  },
+  {
+    "codigo": "SPE022",
+    "colores": [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "forma": "cat-eye",
+    "material": "acetato",
+    "publico": "mujer",
+    "medidas": "52-17 145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p57.jpg"
+  },
+  {
+    "codigo": "SPE020",
+    "colores": [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "forma": "redondo",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "54-18 145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p58.jpg"
+  },
+  {
+    "codigo": "SPE019",
+    "colores": [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "forma": "rectangular",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "57-19 142",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p59.jpg"
+  },
+  {
+    "codigo": "SPE018",
+    "colores": [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "54-16 145",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p60.jpg"
+  },
+  {
+    "codigo": "SPE017",
+    "colores": [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "forma": "cuadrado",
+    "material": "acetato",
+    "publico": "unisex",
+    "medidas": "52-20 146",
+    "proveedor": "Importadora Mafese",
+    "imagen": "imagenes/IMPORTADOR_SOL_2027☀️_p61.jpg"
   }
 ]
