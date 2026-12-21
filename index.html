@@ -5,9 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Catálogo Óptico Centralizado | Dark Luxury</title>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <!-- TensorFlow.js + MobileNet para búsqueda visual en el navegador -->
-  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.17.0/dist/tf.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/mobilenet@2.1.1/dist/mobilenet.min.js"></script>
   <style>
     :root {
       --bg: #090a0f;
@@ -124,7 +121,7 @@
     }
     .visual-left { display: flex; align-items: center; gap: 14px; }
     #previewFoto {
-      width: 64px; height: 64px; object-fit: cover;
+      width: 68px; height: 68px; object-fit: cover;
       border-radius: 10px; border: 1px solid var(--gold); background: #fff;
     }
     .btn-clear {
@@ -226,11 +223,11 @@
 
   <header>
     <h1>CATÁLOGO ÓPTICO CENTRALIZADO</h1>
-    <p>Búsqueda inteligente por código, forma, proveedor y reconocimiento visual por cámara</p>
+    <p>Búsqueda inteligente por código, forma, proveedor y reconocimiento visual IA (CLIP)</p>
   </header>
 
   <div class="marquee">
-    <span>IMPORTADORA MAFESE • IMPORTADORA FORMOSA • CITY VISION • IMPOLENT • INOCHI • MN CHILE • OVERCOME • TLT • VISION VERDE</span>
+    <span>IMPORTADORA MAFESE • IMPORTADORA FORMOSA • MERCAVISION • IMPOLENT • INOCHI • MN CHILE • TLT</span>
   </div>
 
   <div class="controls">
@@ -264,10 +261,10 @@
   <div id="visualBanner">
     <div class="visual-box">
       <div class="visual-left">
-        <img id="previewFoto" src="" alt="Foto buscada" />
+        <img id="previewFoto" src="" alt="Foto recortada y mejorada" />
         <div>
           <strong style="color: var(--gold-light);" id="estadoVisual">Analizando armazón...</strong>
-          <div style="font-size:0.82rem; color:var(--muted);">Mostrando los 24 armazones más parecidos del catálogo</div>
+          <div style="font-size:0.82rem; color:var(--muted);">Recorte automático centrado + IA CLIP • Top 24 más parecidos</div>
         </div>
       </div>
       <button class="btn-clear" onclick="limpiarBusquedaVisual()">✕ Quitar búsqueda por foto</button>
@@ -276,15 +273,19 @@
 
   <div class="stats">
     <span id="contador">Cargando catálogo...</span>
-    <span id="estadoIA">IA Visual: lista al usar cámara</span>
+    <span id="estadoIA">IA Visual (CLIP): lista al usar cámara</span>
   </div>
 
   <main class="grid" id="grid"></main>
 
-  <script>
+  <script type="module">
+    import { AutoProcessor, CLIPVisionModelWithProjection, RawImage } from 'https://cdn.jsdelivr.net/npm/@xenova/transformers@2.17.2';
+
+    const MODEL_ID = 'Xenova/clip-vit-base-patch32';
     let catalogo = [];
     let vectores = null;
-    let netMobile = null;
+    let clipProcessor = null;
+    let clipVisionModel = null;
     let resultadosVisuales = null;
 
     async function iniciar() {
@@ -303,8 +304,8 @@
 
       renderizar();
 
-      // Cargar vectores en segundo plano
-      fetch('vectores.json')
+      // Cargar vectores_clip.json en segundo plano
+      fetch('vectores_clip.json')
         .then(r => r.ok ? r.json() : null)
         .then(data => { if (data) vectores = data; })
         .catch(() => {});
@@ -360,46 +361,82 @@
       }).join('');
     }
 
-    // Procesar foto subida o capturada por cámara
+    // Recorte automático centrado (70%) + mejora ligera de contraste para fotos de pantallas
+    function prepararImagenRecortada(imgElement) {
+      const w = imgElement.naturalWidth;
+      const h = imgElement.naturalHeight;
+      const cropFactor = 0.72; // Conserva el 72% central, quita bordes de otro celular/dedos
+      const cw = Math.round(w * cropFactor);
+      const ch = Math.round(h * cropFactor);
+      const sx = Math.round((w - cw) / 2);
+      const sy = Math.round((h - ch) / 2);
+
+      const canvas = document.createElement('canvas');
+      const maxDim = 512;
+      const scale = Math.min(maxDim / cw, maxDim / ch, 1);
+      canvas.width = Math.round(cw * scale);
+      canvas.height = Math.round(ch * scale);
+
+      const ctx = canvas.getContext('2d');
+      ctx.filter = 'contrast(1.18) saturate(1.05)';
+      ctx.drawImage(imgElement, sx, sy, cw, ch, 0, 0, canvas.width, canvas.height);
+
+      return canvas.toDataURL('image/jpeg', 0.92);
+    }
+
+    // Procesar foto subida o capturada por cámara con CLIP
     document.getElementById('inputFoto').addEventListener('change', async (e) => {
       const file = e.target.files[0];
       if (!file) return;
 
       const banner = document.getElementById('visualBanner');
       const estado = document.getElementById('estadoVisual');
+      const estadoIA = document.getElementById('estadoIA');
       const preview = document.getElementById('previewFoto');
 
       banner.style.display = 'block';
-      estado.textContent = '⏳ Analizando forma y detalles del armazón...';
+      estado.textContent = '⏳ Recortando y mejorando la foto...';
 
-      const imgURL = URL.createObjectURL(file);
-      preview.src = imgURL;
+      const rawURL = URL.createObjectURL(file);
+      const tempImg = new Image();
+      tempImg.src = rawURL;
+      await new Promise(res => { tempImg.onload = res; });
 
-      await new Promise(res => { preview.onload = res; });
+      // Aplicar recorte automático y mostrar la versión recortada en la vista previa
+      const croppedDataUrl = prepararImagenRecortada(tempImg);
+      URL.revokeObjectURL(rawURL);
+      preview.src = croppedDataUrl;
 
       try {
         if (!vectores) {
-          const r = await fetch('vectores.json');
-          if (!r.ok) throw new Error('Aún no se ha subido vectores.json a GitHub.');
+          estado.textContent = '⏳ Descargando vectores CLIP del catálogo...';
+          const r = await fetch('vectores_clip.json');
+          if (!r.ok) throw new Error('No se encontró vectores_clip.json en GitHub.');
           vectores = await r.json();
         }
-        if (!netMobile) {
-          estado.textContent = '⏳ Cargando red neuronal visual (solo la primera vez)...';
-          netMobile = await mobilenet.load({ version: 2, alpha: 1.0 });
+        if (!clipProcessor || !clipVisionModel) {
+          estado.textContent = '⏳ Cargando IA visual CLIP (solo la primera vez)...';
+          estadoIA.textContent = 'IA Visual (CLIP): descargando modelo...';
+          [clipProcessor, clipVisionModel] = await Promise.all([
+            AutoProcessor.from_pretrained(MODEL_ID),
+            CLIPVisionModelWithProjection.from_pretrained(MODEL_ID)
+          ]);
+          estadoIA.textContent = 'IA Visual (CLIP): activa y en caché';
         }
 
-        // Extraer embedding de 1280 dimensiones (misma capa que MobileNetV2 global avg pooling)
-        const embeddingTensor = netMobile.infer(preview, true);
-        const rawVec = await embeddingTensor.data();
-        embeddingTensor.dispose();
+        estado.textContent = '🧠 Comparando con los 2.871 armazones...';
+        const image = await RawImage.fromURL(croppedDataUrl);
+        const image_inputs = await clipProcessor(image);
+        const { image_embeds } = await clipVisionModel(image_inputs);
+        const rawVec = image_embeds.data;
 
         // Normalizar vector de consulta
         let norm = 0;
         for (let i = 0; i < rawVec.length; i++) norm += rawVec[i] * rawVec[i];
-        norm = Math.sqrt(norm);
+        norm = Math.sqrt(norm) || 1;
         const queryVec = Array.from(rawVec, v => v / norm);
 
-        // Calcular similitud coseno contra cada modelo del catálogo
+        // Calcular similitud coseno contra cada modelo en vectores_clip.json
         const scored = catalogo.map(item => {
           const targetVec = vectores[item.imagen];
           if (!targetVec) return { ...item, _score: 0, _similitud: 0 };
@@ -412,19 +449,20 @@
 
         scored.sort((a, b) => b._score - a._score);
         resultadosVisuales = scored;
-        estado.textContent = '✅ ¡Búsqueda visual completada!';
+        estado.textContent = '✅ ¡Búsqueda visual CLIP completada!';
         renderizar();
       } catch (err) {
         estado.textContent = '⚠️ ' + err.message;
       }
     });
 
-    function limpiarBusquedaVisual() {
+    // Exponer función global para el onclick del botón
+    window.limpiarBusquedaVisual = function() {
       resultadosVisuales = null;
       document.getElementById('visualBanner').style.display = 'none';
       document.getElementById('inputFoto').value = '';
       renderizar();
-    }
+    };
 
     ['buscador', 'filtroProveedor', 'filtroForma', 'filtroPublico'].forEach(id => {
       document.getElementById(id).addEventListener('input', renderizar);
